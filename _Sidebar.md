@@ -10,7 +10,7 @@
 
 ## Elevator Domain and Subsystem
 
-#### [Elevator Class Diagram]()
+#### [Elevator Class Diagram](https://github.com/modelint/elevator/blob/main/elevator-management/ev-cd.pdf)
 
 #### Classes
 + [[Cabin]]
