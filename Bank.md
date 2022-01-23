@@ -50,7 +50,7 @@ We use this number to estimate a Cabin’s arrival time at a calling destination
 **Type:** Speed
 
 #### Average stop duration
-The average time that a **Cabin** spends resting at a **Floor** when a destination beyond that Floor in either direction is pending. In other words, we are measuring from the point in time that a Cabin arrives, to the point it starts moving again assuming that a destination is immediately pending.
+The average time that a Cabin spends resting at a Floor when a destination beyond that Floor in either direction is pending. In other words, we are measuring from the point in time that a Cabin arrives, to the point it starts moving again assuming that a destination is immediately pending.
 
 This duration is considered during the bank select algorithm to estimate how long it will take for a Cabin to arrive at a calling floor given that there are one or more possible stops along the way.
 
