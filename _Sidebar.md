@@ -14,12 +14,12 @@
 
 #### Classes
 + [[Accessible Shaft Level]]
-+ [[Cabin]]
 + [[Bank]]
-+ [[Shaft]]
 + [[Bank Level]]
-+ [[Shaft Level]]
++ [[Cabin]]
 + [[Door]]
++ [[Shaft]]
++ [[Shaft Level]]
 
 
 #### Relationships
@@ -29,19 +29,10 @@
 + [[R4]]
 + [[R5]]
 + [[R6]]
-+ [[R7]]
-+ [[R8]]
-+ [[R9]]
-+ [[R10]]
-+ [[R11]]
-+ [[R12]]
-+ [[R13]]
-+ [[R14]]
-+ [[R15]]
-+ [[R16]]
-+ [[R17]]
-+ [[R18]]
-+ [[R19]]
++ [[R28]]
++ [[R29]]
++ [[R38]]
++ [[R53]]
 
 ---
 
