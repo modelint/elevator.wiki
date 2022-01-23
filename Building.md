@@ -16,7 +16,7 @@ Any kind of name is okay here. `My Really Huge Building`, for example. Since the
 #### Average floor gap
 This is the average vertical distance between two adjacent Floors.
 
-[[image/building-10.png]]
+[[images/building-10.png]]
 
 This distance is used by the bank select algorithm when it is gauging distances up and down the Shaft to estimate travel time. This is a derived attribute in theory, but since it never changes and need not be precise, we just enter a reasonable value during initialization.
 
