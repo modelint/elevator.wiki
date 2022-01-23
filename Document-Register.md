@@ -31,7 +31,7 @@ For class models, the **Other** column shows the relationship numbering range.
 
 | #   | Title | Author | Creation | Modification | Version | Native | Other |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :--    | :--   |
-| 1   | [Elevator Subsystem <br> Class Model](https://github.com/modelint/dataflow-semantics/tree/main/flow-subsystem) | Leon Starr | 2018-5-21 | 2022-1-23 | 3.2.2 | Flatland | 1-99
+| 1   | [Elevator Subsystem <br> Class Model](https://github.com/modelint/elevator/tree/main/elevator-management) | Leon Starr | 2018-5-21 | 2022-1-23 | 3.2.2 | Flatland | 1-99
 
 
 
