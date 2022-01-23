@@ -18,7 +18,8 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 
 | #   | Title | Author | Creation | Modification | Version | Native |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
-| 5   | [Floor search algorithm](https://github.com/modelint/elevator/blob/main/Technical%20Notes/tn_5_Floor_search_algorithm.pdf) | Leon Starr | 1999-12-21 | 1999-12-21 | 1.3.0 | PDF |  
+| 5   | [Floor search algorithm](https://github.com/modelint/elevator/blob/main/Technical%20Notes/tn_5_Floor_search_algorithm.pdf) | Leon Starr | 1999-12-21 | 1999-12-21 | 1.3.0 | PDF | 
+| 6   | [Bank select algorithm](https://github.com/modelint/elevator/blob/main/Technical%20Notes/tn_6_Bank_select_algorithm.pdf) | Leon Starr | 2004-1-23 | 2004-1-23 | 1.0.0 | PDF |  
 
 
      
