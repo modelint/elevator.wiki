@@ -4,7 +4,7 @@
 
 ### Technical Notes
 
-#### [first tn name]()
+#### [1 Floor select algorithm](https://github.com/modelint/elevator/blob/main/Technical%20Notes/tn_1_Floor_select_algorithm.pdf)
 
 ---
 
