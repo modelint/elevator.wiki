@@ -25,7 +25,7 @@ Banks are named uniquely by policy.
 ### Attributes
 
 #### Name
-Banks are typically named according to the intended purpose. A Bank titled *Tower* might provide express service to higher floors by skipping lower floors. A Bank titled *Freight* might be configured so that the Door stays open for a longer period and can access all Floors.
+Banks are typically named according to the intended purpose. A Bank titled `Tower` might provide express service to higher floors by skipping lower floors. A Bank titled `Freight` might be configured so that the Door stays open for a longer period and can access all Floors.
 
 **Type:** Name
 
@@ -35,12 +35,12 @@ The amount of time to hold doors open after arriving at a Floor before automatic
 **Type:** Duration
 
 #### Block clear time 
-The amount of time to wait after a [[Door]] is obstructed before attempting to close it again. This will probably be shorter than the [Passenger load time](https://github.com/modelint/elevator/wiki/Bank#passenger-load-time).
+The amount of time to wait after a Door is obstructed before attempting to close it again. This will probably be shorter than the [Passenger load time](https://github.com/modelint/elevator/wiki/Bank#passenger-load-time).
 
 **Type:** Duration
 
 #### Max close attempts
-The maximum number of consecutive attempts permitted to close an obstructed **Door**. If this value is exceeded, the Shaft is taken out of service.
+The maximum number of consecutive attempts permitted to close an obstructed Door. If this value is exceeded, the Shaft is taken out of service.
 
 **Type:** Count
 
@@ -50,9 +50,9 @@ We use this number to estimate a Cabin’s arrival time at a calling destination
 **Type:** Speed
 
 #### Average stop duration
-The average time that a **Cabin** spends resting at a **Floor** when a destination beyond that **Floor** in either direction is pending. In other words, we are measuring from the point in time that a **Cabin** arrives, to the point it starts moving again assuming that a destination is immediately pending.
+The average time that a **Cabin** spends resting at a **Floor** when a destination beyond that Floor in either direction is pending. In other words, we are measuring from the point in time that a Cabin arrives, to the point it starts moving again assuming that a destination is immediately pending.
 
-This duration is considered during the bank select algorithm to estimate how long it will take for a **Cabin** to arrive at a calling floor given that there are one or more possible stops along the way.
+This duration is considered during the bank select algorithm to estimate how long it will take for a Cabin to arrive at a calling floor given that there are one or more possible stops along the way.
 
 **Type:** Duration
 
