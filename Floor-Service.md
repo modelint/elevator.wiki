@@ -8,6 +8,7 @@ In other words, this is an Accessible Shaft Level designated to handle a call fr
 ### Attributes
 
 #### Direction
-The passenger has requested a Cabin moving in this direction. 
+The passenger has requested a Cabin moving in this direction.
+
 **Type:** Direction
 
