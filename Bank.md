@@ -6,7 +6,7 @@ Consider an example where you organize five Shafts by defining two Banks.
 
 [[images/bank-10.png]]
 
-Bank `B1` will serve the lower Floors while **B2** serves the higher Floors.
+Bank `B1` will serve the lower Floors while `B2` serves the higher Floors.
 
 All Shafts in a Bank respond to the same floor up/down calls. If someone were to press the up button near Shaft `S1` in `B1` he or she would expect a lower floor servicing Cabin to arrive in response. While it may be a good idea to define Banks with Shafts that are physically near each other, Banks may be configured with any collection of one or more Shafts.
 
