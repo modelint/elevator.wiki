@@ -35,7 +35,7 @@ The amount of time to hold doors open after arriving at a Floor before automatic
 **Type:** Duration
 
 #### Block clear time 
-The amount of time to wait after a [[Door]] is obstructed before attempting to close it again. This will probably be shorter than the Passenger load time.
+The amount of time to wait after a [[Door]] is obstructed before attempting to close it again. This will probably be shorter than the [Passenger load time](https://github.com/modelint/elevator/wiki/Bank#passenger-load-time).
 
 **Type:** Duration
 
