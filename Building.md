@@ -1,6 +1,10 @@
 ## Building
 A physical structure serviced by a mechanical, software controlled lifting system such as a hotel, skyscraper, parking garage or even a really big house.
 
+### Identifiers
+1. Name
+
+It is assumed, in this release anyway, that there is only ever one instance of Building, so it must be unique.
 
 ### Attributes
 
@@ -17,5 +21,3 @@ This is the average vertical distance between two adjacent Floors.
 This distance is used by the bank select algorithm when it is gauging distances up and down the Shaft to estimate travel time. This is a derived attribute in theory, but since it never changes and need not be precise, we just enter a reasonable value during initialization.
 
 **Type:** Distance
-
-
