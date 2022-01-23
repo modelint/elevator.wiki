@@ -6,6 +6,8 @@
 
 #### [5 Floor search algorithm](https://github.com/modelint/elevator/blob/main/Technical%20Notes/tn_5_Floor_search_algorithm.pdf)
 
+#### [6 Bank select algorithm](https://github.com/modelint/elevator/blob/main/Technical%20Notes/tn_6_Bank_select_algorithm.pdf)
+
 ---
 
 ## Elevator Domain and Subsystem
