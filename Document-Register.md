@@ -18,7 +18,7 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 
 | #   | Title | Author | Creation | Modification | Version | Native |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
-| 1   | [tn name]() | Leon Starr | 2022-1-8 | 2022-1-8 | 0.1.0 | doctype |  
+| 5   | [Floor search algorithm](https://github.com/modelint/elevator/blob/main/Technical%20Notes/tn_1_Floor_select_algorithm.pdf) | Leon Starr | 1999-12-21 | 1999-12-21 | 1.3.0 | PDF |  
 
 
      
