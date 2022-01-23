@@ -11,7 +11,7 @@ Unique by policy
 #### ID
 Each Shaft is numbered uniquely, `S1, S2, ...`
 
-Type: Shaft ID, based on Nominal
+Type: Shaft ID, based on Nominal in the form `S<n>`
 
 #### Bank
 **Bank.Name**
