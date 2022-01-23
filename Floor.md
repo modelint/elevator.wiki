@@ -3,7 +3,7 @@ A Floor is a horizontal level intersecting at least one Shaft in a Building. It 
 ### Attributes
 
 ### Name
-A letter, number or short label (**P1, L, MEZZ, 1, 2, 3** for example) typically appearing on buttons inside the Cabin.
+A letter, number or short label (`P1, L, MEZZ, 1, 2, 3` for example) typically appearing on buttons inside the Cabin.
 
 **Type:** Level Name
 
