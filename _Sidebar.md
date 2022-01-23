@@ -16,10 +16,17 @@
 + [[Accessible Shaft Level]]
 + [[Bank]]
 + [[Bank Level]]
++ [[Bottom Bank Level]]
++ [[Building]]
 + [[Cabin]]
 + [[Door]]
++ [[Floor]]
++ [[Floor Service]]
++ [[Middle Bank Level]]
 + [[Shaft]]
 + [[Shaft Level]]
++ [[Top Bank Level]]
++ [[Transfer]]
 
 
 #### Relationships
