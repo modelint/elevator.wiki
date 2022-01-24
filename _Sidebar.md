@@ -61,6 +61,8 @@
 
 #### [Door](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/door/door-smd.pdf)
 
+---
+
 ## Supporting Domains
 
 #### [UI]()
