@@ -61,6 +61,8 @@
 
 #### [Door](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/door/door-smd.pdf)
 
+#### [Accessible Shaft Level](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/accessible-shaft-level/asl-smd.pdf)
+
 ---
 
 ## Supporting Domains
