@@ -55,7 +55,7 @@
 
 ### State Models
 
-#### [Door](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/door/door_lifecycle.pdf)
+#### [Door](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/door/door-smd.pdf)
 
 ## Supporting Domains
 
