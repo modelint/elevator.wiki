@@ -49,7 +49,7 @@
 
 ---
 
-## Behavior
+### Behavior
 
 ### [Class Collaboration Diagram](https://github.com/modelint/elevator/blob/main/elevator-management/class-collaboration-diagram.pdf)
 
