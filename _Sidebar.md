@@ -53,11 +53,11 @@
 
 ### [Class Collaboration Diagram](https://github.com/modelint/elevator/blob/main/elevator-management/class-collaboration-diagram.pdf)
 
-### Assigner State Machines
+#### Assigner State Machines
 
 #### [R53/Shaft](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/R53-assigner/R53-smd.pdf)
 
-### Lifecycle State Machines
+#### Lifecycle State Machines
 
 #### [Door](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/door/door-smd.pdf)
 
