@@ -1,0 +1,1 @@
+Copyright © Leon Starr, 1999, 2002, 2017
