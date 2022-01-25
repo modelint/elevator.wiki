@@ -65,7 +65,8 @@
 
 #### [Cabin](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/cabin/cabin-smd.pdf)
 
-#### Floor Service
+#### [Floor Service](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/floor-service/floor-service-cd.pdf)
+
 #### Transfer
 
 ---
