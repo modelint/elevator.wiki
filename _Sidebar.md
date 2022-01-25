@@ -63,7 +63,8 @@
 
 #### [Accessible Shaft Level](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/accessible-shaft-level/asl-smd.pdf)
 
-#### Cabin
+#### [Cabin](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/cabin/cabin-smd.pdf)
+
 #### Floor Service
 #### Transfer
 
