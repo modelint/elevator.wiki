@@ -1,0 +1,1 @@
+I have some initial notes and a class model sketch for this domain to be uploaded soon.
