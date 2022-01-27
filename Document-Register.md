@@ -35,6 +35,7 @@ For class models, the **Other** column shows the relationship numbering range.
 | 1   | [Elevator Subsystem <br> Class Model](https://github.com/modelint/elevator/tree/main/elevator-management) | Leon Starr | 2018-5-21 | 2022-1-23 | 3.2.2 | Flatland | 1-99
 | 2   | [Accessible Shaft Level <br> State Machine Diagram](https://github.com/modelint/elevator/tree/main/elevator-management/state-models/accessible-shaft-level) | Leon Starr | 2019-5-12 | 2019-5-12 | 3.1.3 | Flatland | 
 | 3   | [Floor Service <br> State Machine Diagram](https://github.com/modelint/elevator/tree/main/elevator-management/state-models/floor-service) | Leon Starr | 2019-5-12 | 2019-5-12 | 3.1.1 | Flatland | 
+| 4   | [Transfer <br> State Machine Diagram](https://github.com/modelint/elevator/tree/main/elevator-management/state-models/transfer) | Leon Starr | 2019-5-12 | 2019-5-12 | 3.3.2 | Flatland | 
 | 6   | [Cabin State Machine Diagram](https://github.com/modelint/elevator/tree/main/elevator-management/state-models/cabin) | Leon Starr | 2019-5-12 | 2019-5-12 | 3.1.2 | Flatland | 
 | 10   | [R53 / Shaft Multiple Assigner <br> State Machine Diagram](https://github.com/modelint/elevator/tree/main/elevator-management/state-models/R53-assigner) | Leon Starr | 2019-5-12 | 2019-5-12 | 3.2.4 | Flatland | 
 | 12   | [Elevator Management <br> Class Collaboration Diagram](https://github.com/modelint/elevator/blob/main/elevator-management/class-collaboration-diagram.pdf) | Leon Starr | 2018-6-21 | 2018-6-21 | 3.2.3 | PDF | 
