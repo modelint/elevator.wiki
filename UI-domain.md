@@ -6,8 +6,8 @@ Those old implementations in crusty old languages such as Flash, C# and Visual B
 
 The original specifications survive however!
 
-[Floor scaling algorithm]()
+[Floor scaling algorithm](https://github.com/modelint/elevator/blob/main/ui/technical-notes/tn-4-floor-scaling-algorithm.pdf)
 
-[Elevator 2 GUI Spec]()
+[Elevator 2 GUI Spec](https://github.com/modelint/elevator/blob/main/ui/technical-notes/tn-5-elevator2-GUIspec.pdf)
 
 I would be thrilled if someone out there could cobble one together on a more modern platform.
