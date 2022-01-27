@@ -51,7 +51,7 @@
 
 ### Behavior
 
-### [Class Collaboration Diagram](https://github.com/modelint/elevator/blob/main/elevator-management/class-collaboration-diagram.pdf)
+### [Class Collaboration Diagram](https://github.com/modelint/elevator/blob/main/elevator-management/collaboration-diagram/class-collaboration-diagram.pdf)
 
 #### Assigner State Machines
 
