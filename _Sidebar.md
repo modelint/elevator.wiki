@@ -74,7 +74,7 @@
 
 ## Supporting Domains
 
-#### [[UI domain]]]
+#### [[UI domain]]
 
 #### [[Motion domain]]
 
