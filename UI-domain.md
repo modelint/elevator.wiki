@@ -9,3 +9,5 @@ The original specifications survive however!
 [Floor scaling algorithm]()
 
 [Elevator 2 GUI Spec]()
+
+I would be thrilled if someone out there could cobble one together on a more modern platform.
