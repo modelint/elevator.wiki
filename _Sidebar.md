@@ -32,7 +32,10 @@
 + [[Top Bank Level]]
 + [[Transfer]]
 
-#### [Methods](https://github.com/modelint/elevator/tree/main/elevator-management/class-methods/cabin)
+#### [Cabin methods](https://github.com/modelint/elevator/tree/main/elevator-management/class-methods/cabin)
+
+#### [Bank level methods](https://github.com/modelint/elevator/tree/main/elevator-management/class-methods/bank-level)
+
 
 
 #### Relationships
