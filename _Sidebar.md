@@ -74,11 +74,11 @@
 
 ## Supporting Domains
 
-#### [UI]()
+#### [[UI domain]]]
 
-#### [Motion]()
+#### [[Motion domain]]
 
-#### [SIO]()
+#### [[Signal IO domain]]
 
 ---
 
