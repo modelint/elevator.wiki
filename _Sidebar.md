@@ -4,6 +4,9 @@
 ### [[Domains]]
 
 ---
+
+## Elevator Management Domain
+
 #### [[Document Register]]
 
 ### Technical Notes
@@ -13,8 +16,6 @@
 #### [6 Bank select algorithm](https://github.com/modelint/elevator/blob/main/technical-notes/tn_6_Bank_select_algorithm.pdf)
 
 ---
-
-## Elevator Management Domain
 
 ### [[Elevator Subsystem]]
 
