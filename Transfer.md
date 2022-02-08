@@ -3,7 +3,7 @@ A Cabin can only go one place at a time. A Transfer represents the current desti
 ### Identifiers
 1. Shaft
 
-With a 1c:1c association, you typically have a choice of either reference, `Shaft` or `Shaft + Destination floor`, as an identifier. Since the reference to `Shaft` is adequate and the other reference includes `Shaft` there is only one irreducible identifier choice. You could, of course, use the `Shaft + Destination floor' reference as a super identifier, but we don't generally mark such identifiers unless we need them to impose a special constraint which we have no need for here.
+With a 1c:1c association, you typically tag each reference as an identifier, `Shaft` or `Shaft + Destination floor`, in this case. Since the reference to `Shaft` is adequate and the other reference includes `Shaft` there is only one irreducible identifier choice. You could, of course, tag the `Shaft + Destination floor' reference as a super identifier, but we don't generally single out such identifiers unless we need them to impose a special constraint.
 
 ### Attributes
 
