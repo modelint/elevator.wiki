@@ -3,7 +3,9 @@ A passenger at a Floor may request a Cabin going up or down. No particular Cabin
 In other words, this is an Accessible Shaft Level designated to handle a call from a Floor.
 
 ### Identifiers
-1. Bank + Floor + Shaft
+1. Floor + Shaft + Direction
+
+You can have both an up and a down floor call request pending at the same Accessible Shaft Level. So you need the Direction attribute in the Identifier.
 
 ### Attributes
 
