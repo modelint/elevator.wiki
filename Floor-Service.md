@@ -4,6 +4,7 @@ In other words, this is an Accessible Shaft Level designated to handle a call fr
 
 ### Identifiers
 1. Floor + Shaft + Direction
+2. Bank + Floor + Direction
 
 You can have both an up and a down floor call request pending at the same Accessible Shaft Level. So you need the Direction attribute in the Identifier.
 
