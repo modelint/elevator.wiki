@@ -1,6 +1,6 @@
 Welcome to the elevator wiki!
 
-2025-11-4 Update: I am in the process of parsing the elevator models via the xuml-populate repository and scrall. In the process, I am making various changes to the action language to make it consistent with both the latest version of Scrall and the SM Metamodel. If you want to see the latest processed version of the Elevator, please go here.  Once I get everything working, I plan to copy the updated files back here. -LS
+2025-11-4 Update: I am in the process of parsing the elevator models via the [xuml-populate](https://github.com/modelint/xuml-populate) repository and [Scrall](https://github.com/modelint/scrall/wiki). In the process, I am making various changes to the action language to make it consistent with both the latest version of Scrall and the SM Metamodel. If you want to see the latest processed version of the Elevator, please go here.  Once I get everything working, I plan to copy the updated files back here. -LS
 
 I am in the process of pushing up all of my 2017 Elevator 3.0 Case Study materials as I find time in my evenings and weekends. The class and state machine diagrams are being converted to [Flatland](https://github.com/modelint/flatland-model-diagram-editor/wiki).
 
