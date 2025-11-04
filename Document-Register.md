@@ -36,7 +36,7 @@ For class models, the **Other** column shows the relationship numbering range.
 | 2   | [Accessible Shaft Level <br> State Machine Diagram](https://github.com/modelint/elevator/tree/main/elevator-management/state-models/accessible-shaft-level) | Leon Starr | 2019-5-12 | 2019-5-12 | 3.1.3 | Flatland | 
 | 3   | [Floor Service <br> State Machine Diagram](https://github.com/modelint/elevator/tree/main/elevator-management/state-models/floor-service) | Leon Starr | 2019-5-12 | 2019-5-12 | 3.1.1 | Flatland | 
 | 4   | [Transfer <br> State Machine Diagram](https://github.com/modelint/elevator/tree/main/elevator-management/state-models/transfer) | Leon Starr | 2019-5-12 | 2019-5-12 | 3.3.2 | Flatland | 
-| 5   | [Bank Level <br> State Machine Diagram](https://github.com/modelint/elevator/tree/main/elevator-management/state-models/bank-level) | Leon Starr | 2025-11-4 | 2025-11-4 | 0.1.0 | Flatland | 
+| 5   | [Bank Level <br> State Machine Diagram]() | Leon Starr | 2025-11-4 | 2025-11-4 | 0.1.0 | Flatland | 
 | 6   | [Cabin State Machine Diagram](https://github.com/modelint/elevator/tree/main/elevator-management/state-models/cabin) | Leon Starr | 2019-5-12 | 2019-5-12 | 3.1.2 | Flatland |
 | 8   | [Domain Diagram](https://github.com/modelint/elevator/blob/main/td-8-domain-diagram.pdf) | Leon Starr | 2017-6-28 | 2017-6-28 | 3.2.4 | PDF |  
 | 10   | [R53 / Shaft Multiple Assigner <br> State Machine Diagram](https://github.com/modelint/elevator/tree/main/elevator-management/state-models/R53-assigner) | Leon Starr | 2019-5-12 | 2019-5-12 | 3.2.4 | Flatland | 
