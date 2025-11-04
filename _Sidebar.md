@@ -69,6 +69,8 @@
 
 #### [Accessible Shaft Level](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/accessible-shaft-level/asl-smd.pdf)
 
+#### Bank Level -- In progress, upgrading Floor request method to a state activity
+
 #### [Cabin](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/cabin/cabin-smd.pdf)
 
 #### [Floor Service](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/floor-service/floor-service-cd.pdf)
