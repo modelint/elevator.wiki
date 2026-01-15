@@ -13,3 +13,5 @@ And some early model sketches:
 The important point is that the Transport Domain can be configured to move cabins around, but the domain doesn't know anything about the internal structure or terminology used in the Elevator Management Domain. Mappings do need to be defined such as a correspondence between Cabin and Load instances and Floor and Stop instances.
 
 Furthermore, the Transport Domain knows nothing about any particular brand of motor or sensor. It simply computes loads and acceleration and other physical properties which the SIO domain can mediate in/out via varies types of signals, events and commands.
+
+Everything else is in the [Transport domain folder](https://github.com/modelint/elevator/tree/main/system/transport)
