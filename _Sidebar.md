@@ -83,7 +83,6 @@
 
 #### [[UI domain]]
 
-#### [UI domain](https://github.com/modelint/elevator/tree/main/system/ui/technical-notes)
 
 #### [Transport domain](https://github.com/modelint/elevator/tree/main/system/transport)
 
