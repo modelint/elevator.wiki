@@ -81,9 +81,9 @@
 
 ## Supporting Domains
 
-#### [[UI domain]]
+#### [UI domain](https://github.com/modelint/elevator/tree/main/system/ui/technical-notes)
 
-#### [[Transport domain]]
+#### [Transport domain](https://github.com/modelint/elevator/tree/main/system/transport)
 
 #### [[Signal IO domain]]
 
