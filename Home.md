@@ -6,8 +6,4 @@ This is a key preparatory step before we can execute the elevator in this year's
 
 In the process I have ensured that all of the Scrall actions parse and populate correctly.
 
-And having just copied over all the new files, most of the Elevator wiki links are broken.
-
-Fixing all that today!
-
 — Leon 2026-1-15
