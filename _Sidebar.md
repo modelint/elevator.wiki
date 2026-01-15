@@ -19,7 +19,7 @@
 
 ### [[Elevator Subsystem]]
 
-#### [Elevator Class Diagram](https://github.com/modelint/elevator/blob/main/elevator-management/class-diagram/ev-cd.pdf)
+#### [Elevator Class Diagram](https://github.com/modelint/elevator/blob/main/system/elevator-management/elevator/class-model/elevator.pdf)
 
 #### Classes
 + [[Accessible Shaft Level]]
