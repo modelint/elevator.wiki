@@ -61,21 +61,21 @@
 
 #### Assigner State Machines
 
-#### [R53/Shaft](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/R53-assigner/R53-smd.pdf)
+#### [R53/Shaft](https://github.com/modelint/elevator/blob/main/system/elevator-management/elevator/state-machines/R53.pdf)
 
 #### Lifecycle State Machines
 
-#### [Door](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/door/door-smd.pdf)
+#### [Door](https://github.com/modelint/elevator/blob/main/system/elevator-management/elevator/state-machines/door.pdf)
 
-#### [Accessible Shaft Level](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/accessible-shaft-level/asl-smd.pdf)
+#### [Accessible Shaft Level](https://github.com/modelint/elevator/blob/main/system/elevator-management/elevator/state-machines/asl.pdf)
 
-#### Bank Level -- In progress 2025-11-4, upgrading Floor request method to a state activity
+#### [Bank Level](https://github.com/modelint/elevator/blob/main/system/elevator-management/elevator/state-machines/bank-level.pdf)
 
-#### [Cabin](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/cabin/cabin-smd.pdf)
+#### [Cabin](https://github.com/modelint/elevator/blob/main/system/elevator-management/elevator/state-machines/cabin.pdf)
 
-#### [Floor Service](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/floor-service/floor-service-cd.pdf)
+#### [Floor Service](https://github.com/modelint/elevator/blob/main/system/elevator-management/elevator/state-machines/floor-service.pdf)
 
-#### [Transfer](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/transfer/transfer-cd.pdf)
+#### [Transfer](https://github.com/modelint/elevator/blob/main/system/elevator-management/elevator/state-machines/transfer.pdf)
 
 ---
 
