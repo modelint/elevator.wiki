@@ -10,4 +10,7 @@ The original specifications survive however!
 
 [Elevator 2 GUI Spec](https://github.com/modelint/elevator/blob/main/ui/technical-notes/tn-5-elevator2-GUIspec.pdf)
 
+Everything else is in the [UI domain folder](https://github.com/modelint/elevator/tree/main/system/ui/technical-notes)
+
+
 I would be thrilled if someone out there could cobble one together on a more modern platform.
