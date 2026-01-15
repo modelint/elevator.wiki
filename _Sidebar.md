@@ -83,8 +83,7 @@
 
 #### [[UI domain]]
 
-
-#### [Transport domain](https://github.com/modelint/elevator/tree/main/system/transport)
+#### [[Transport domain]]
 
 #### [[Signal IO domain]]
 
