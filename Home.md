@@ -3,39 +3,45 @@
 _This intro is currently being revised.  Your patience is appreciated! - LS 2026-08-6_
 
 This case study proceeds from a natural language statement of system behavioral requirements to a complete
-software system specification that is:
+__software__ system specification that is:
 
 - executable
 - platform independent
 
 By _executable_, we mean that you can run the models and see how they behave without writing any programming
-language code. Tools are available that let you build, populate, debug, and run the models just like code
-but at a level of abstraction suited to the real world system, not any specific implementation.
+language code.  You can build, populate, debug, and run the models just like code
+but at a level of abstraction suited to the real world system, not any specific implementation. And here we will 
+walk through an open source tool chain to execute the case study models.
 
 By _platform independent_, we mean that there are no assumptions about the computing hardware, operating system,
 programming language, programming paradigm, data architecture or anything specific to an implementation.
 
 For example, a synchronization requirement like `The doors may not open while the cabin is in motion` is a 
-behavioral requirement that must be implemented regardless of platform or design. Furthermore, it must be
-testable across platforms and platform versions.
+behavioral requirement that must be implemented regardless of platform or design. Our models both specify
+this rule and can drive conformance tests across platforms and platform versions.
 
-This case study consists of:
+## Key components
 
-[The natural language requirements]()
+This case study begins with the [natural language requirements]()
 
 Natural language requirements are, by their nature, ambiguous, incomplete, self-contradictory, and so forth. We'll 
 need models to resolve those issues, but plain text serves as a useful and necessary starting point.
 
-[Domain diagram]()
+[The big picture]()
 
-This give us the big picture of our system without using platform specific boundaries or an arbitary box-in-box
-functional decomposition. Instead we identify distinct subject matter. A domain is a coherent, self consistent
-set of semantics, information, rules, policies, logic, behavior, synchronization, and computation. Any given domain
-may be fully, partially, or not modeled at all. A domain may be implemented on a single, or multiple processors, processes,
-threads, or any other unit of execution.
+We use a domain diagram as our big picture. It provides a system breakdown with properites you won't get wth a 
+traditional box-in-box functional decomposition bleeding into platform specific boundaries. Instead we identify 
+distinct subject matter. A domain is a coherent, self consistent
+set of semantics, information, rules, policies, logic, behavior, synchronization, and computation.
 
-The Elevator Case Study fully models the most critical domain, though models do exist fully and in part for the non-modeled
-domains. They just aren't yet part of this case study.
+Linear Algebra is an example of a subject matter. It can be implemented as one or more math libraries locally, in the cloud,
+wherever, but the subject matter can be defined independently of its packaging and implementation.
+
+Any given domain may be fully, partially, or not modeled at all. A domain may be implemented on single, 
+or multiple processors, processes, threads, or any other unit of execution.
+
+And while we identify the required domains in a system, we don't necessarily model all of them. We model only where
+we make a critical and valuable contribution to our system's development.
 
 I have created a [series of youtube vidoes]() that provide a deeper exploration and explanation of the 
 ideas above.
