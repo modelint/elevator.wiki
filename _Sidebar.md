@@ -11,15 +11,15 @@
 
 ### Technical Notes
 
-#### [5 Floor search algorithm](https://github.com/modelint/elevator/blob/main/technical-notes/tn_5_Floor_search_algorithm.pdf)
+#### [5 Floor search algorithm](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/docs/technical-notes/tn_5_Floor_search_algorithm.pdf)
 
-#### [6 Bank select algorithm](https://github.com/modelint/elevator/blob/main/technical-notes/tn_6_Bank_select_algorithm.pdf)
+#### [6 Bank select algorithm](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/docs/technical-notes/tn_6_Bank_select_algorithm.pdf)
 
 ---
 
 ### [[Elevator Subsystem]]
 
-#### [Elevator Class Diagram](https://github.com/modelint/elevator/blob/main/system/elevator-management/elevator/class-model/elevator.pdf)
+#### [Elevator Class Diagram](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/class-model/elevator.pdf)
 
 #### Classes
 + [[Accessible Shaft Level]]
@@ -37,7 +37,7 @@
 + [[Top Bank Level]]
 + [[Transfer]]
 
-#### [Methods](https://github.com/modelint/elevator/tree/main/system/elevator-management/elevator/methods)
+#### [Methods](https://github.com/modelint/elevator/tree/main/elevator/elevator-management/elevator/methods)
 
 #### Relationships
 + [[R1]]
@@ -57,25 +57,25 @@
 
 ### Behavior
 
-### [Class Collaboration Diagram](https://github.com/modelint/elevator/blob/main/system/elevator-management/elevator/collaboration-diagram/class-collaboration-diagram.pdf)
+### [Class Collaboration Diagram](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/collaboration-diagram/class-collaboration-diagram.pdf)
 
 #### Assigner State Machines
 
-#### [R53/Shaft](https://github.com/modelint/elevator/blob/main/system/elevator-management/elevator/state-machines/R53.pdf)
+#### [R53/Shaft](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/state-machines/R53.pdf)
 
 #### Lifecycle State Machines
 
-#### [Door](https://github.com/modelint/elevator/blob/main/system/elevator-management/elevator/state-machines/door.pdf)
+#### [Door](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/state-machines/door.pdf)
 
-#### [Accessible Shaft Level](https://github.com/modelint/elevator/blob/main/system/elevator-management/elevator/state-machines/asl.pdf)
+#### [Accessible Shaft Level](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/state-machines/asl.pdf)
 
-#### [Bank Level](https://github.com/modelint/elevator/blob/main/system/elevator-management/elevator/state-machines/bank-level.pdf)
+#### [Bank Level](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/state-machines/bank-level.pdf)
 
-#### [Cabin](https://github.com/modelint/elevator/blob/main/system/elevator-management/elevator/state-machines/cabin.pdf)
+#### [Cabin](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/state-machines/cabin.pdf)
 
-#### [Floor Service](https://github.com/modelint/elevator/blob/main/system/elevator-management/elevator/state-machines/floor-service.pdf)
+#### [Floor Service](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/state-machines/floor-service.pdf)
 
-#### [Transfer](https://github.com/modelint/elevator/blob/main/system/elevator-management/elevator/state-machines/transfer.pdf)
+#### [Transfer](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/state-machines/transfer.pdf)
 
 ---
 
