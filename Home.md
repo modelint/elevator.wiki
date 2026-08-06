@@ -9,7 +9,7 @@ software system specification that is:
 - platform independent
 
 By _executable_, we mean that you can run the models and see how they behave without writing any programming
-language code. Tools are avaiable that let you build, populate, debug, and run the models just like code
+language code. Tools are available that let you build, populate, debug, and run the models just like code
 but at a level of abstraction suited to the real world system, not any specific implementation.
 
 By _platform independent_, we mean that there are no assumptions about the computing hardware, operating system,
@@ -43,6 +43,16 @@ ideas above.
 [Models]()
 
 [Analysis notes]()
+
+### The modeling language
+
+Perhaps you are using SysML, Cameo, Magicdraw, UML, or some other standard.
+
+What we are doing here is achievable in or alongside your organization’s existing standards.
+
+Shlaer-Mellor is a way of defining a system that can be expressed in a variety of tools and standards.
+
+What matters is that it guides your models to have certain qualities.
 
 
 The modeling language is Shlaer-Mellor and when it is expressed as UML (it doesn't have to be) we call it
