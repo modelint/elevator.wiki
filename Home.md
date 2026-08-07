@@ -20,6 +20,8 @@ incompleteness, inconsistent levels of detail, intrusive over-specification of t
 
 It doesn't take much modeling of the type I describe to expose these faults.
 
+And that's why it's best to spend less time writing requirements and more time modeling them properly.
+
 
  to a complete
 __software__ system specification that is:
