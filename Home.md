@@ -11,7 +11,17 @@ This particular case is chosen so that any related instructional material can pu
 
 ### From concept to models
 
-This case study proceeds from a natural language statement of system behavioral requirements to a complete
+This case study begins with a natural language statement of system behavioral requirements.
+
+In my experience on real projects, natural language requirements range from fuzzy concepts in the minds of stakeholders to massive databases of detailed, indexed, and cross-referenced statements.
+
+But in all cases, even carefully regulated medical systems, such requirements are riddled with ambiguity, self-contradiction,
+incompleteness, inconsistent levels of detail, intrusive over-specification of the implementation, and so forth.
+
+All you have to do is a little modeling of the type I describe to expose these faults hidden in even the most careful efforts at specification.
+
+
+ to a complete
 __software__ system specification that is:
 
 - executable
