@@ -1,6 +1,6 @@
 ## Elevator Case Study Wiki
 
-_This intro is currently being revised.  Your patience is appreciated! - LS 2026-08-7_
+What does an unambiguous, executable, and platform agnostic statement of a system's required behaivor look like?
 
 This case study proceeds from a natural language statement of system behavioral requirements to a complete
 __software__ system specification that is:
@@ -66,6 +66,19 @@ Shlaer-Mellor Executable UML.
 
 Shlaer-Mellor designed precisely for these purposes.
 
+
+---
+
+_This intro is currently being revised.  Your patience is appreciated! - LS 2026-08-7_
+
+
+#### Writing notes
+
+What does an unambiguous, executable, and platform agnostic statement of a system's required behaivor look like?
+
+Purpose: Pedagogical / Demo 
+
+ (executable, platform independent)
 
 
 natural languaginformal and limited initial requirements to 
