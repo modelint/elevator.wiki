@@ -9,7 +9,7 @@ in 40+ story buildings.
 
 This particular case is chosen so that any related instructional material can put the focus on the analysis and modeling without having to spend a lot of time explaining the system itself. Most of us interact with elevators in everyday life.
 
-### Concept to models
+### From concept to models
 
 This case study proceeds from a natural language statement of system behavioral requirements to a complete
 __software__ system specification that is:
