@@ -52,7 +52,7 @@ All of the modeled content is defined as human readable text. We build our model
 From there we can use open source tools to generate a diagrams in a variety of notations. 
 While indispensable for human evaluation, AI doesn't care about your diagrams.
 
-### Enough reading, let's go look at the models
+### Enough reading, let's go look at the models!
 
 [The initial requirements]()
 
