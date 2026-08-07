@@ -38,6 +38,10 @@ For example, a synchronization requirement like `The doors may not open while th
 behavioral requirement that must be implemented regardless of platform or design. Our models both specify
 this rule and can drive conformance tests across platforms and platform versions.
 
+### The modeling language
+
+To pull off these two feats, we need a modeling language expressly designed for this purpose.
+
 ## Key components
 
 This case study begins with the [natural language requirements]()
