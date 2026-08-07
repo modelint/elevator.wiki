@@ -50,7 +50,15 @@ notation, or standards you wrap around it.
 
 All of the modeled content is defined as human readable text. We build our models using a simple text editor.
 From there we can use open source tools to generate a diagrams in a variety of notations. 
-While indispensible for human evaluation, AI doesn't care about your diagrams.
+While indispensable for human evaluation, AI doesn't care about your diagrams.
+
+### Enough reading, let's go look at the models
+
+[The initial requirements]()
+
+[The big picture of the system]()
+
+[The elevator models]()
 
 
 ## Key components
