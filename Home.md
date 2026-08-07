@@ -2,6 +2,8 @@
 
 What does an unambiguous, executable, and platform agnostic statement of a system's required behaivor look like?
 
+That's the objective of this case study.
+
 This case study proceeds from a natural language statement of system behavioral requirements to a complete
 __software__ system specification that is:
 
