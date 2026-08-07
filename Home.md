@@ -24,16 +24,12 @@ That said, writing down the requirements is an essential step, but as we'll see 
 
 ### The elevator models are executable
 
- to a complete
-__software__ system specification that is:
-
-- executable
-- platform independent
-
 By _executable_, we mean that you can run the models and see how they behave without writing any programming
 language code.  You can build, populate, debug, and run the models just like code
 but at a level of abstraction suited to the real world system, not any specific implementation. And here we will 
 walk through an open source tool chain to execute the case study models.
+
+### The elevator models are platform independent
 
 By _platform independent_, we mean that there are no assumptions about the computing hardware, operating system,
 programming language, programming paradigm, data architecture or anything specific to an implementation.
