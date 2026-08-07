@@ -18,7 +18,7 @@ On real projects, natural language requirements range from fuzzy concepts in the
 But in all cases, even carefully regulated medical systems, such requirements are riddled with ambiguity, self-contradiction,
 incompleteness, inconsistent levels of detail, intrusive over-specification of the implementation, and so forth.
 
-All you have to do is a little modeling of the type I describe to expose these faults hidden in even the most careful efforts at specification.
+It doesn't take much modeling of the type I describe to expose these faults.
 
 
  to a complete
