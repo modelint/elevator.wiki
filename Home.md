@@ -22,7 +22,7 @@ It doesn't take much modeling of the type I describe to expose these faults.
 
 That said, writing down the requirements is an essential step, but as we'll see, you can be more relaxed with the natural language if you know you are going to rely on modeling to nail down a solid unambiguous statement of the system.
 
-### What the mod
+### What makes these models different
 
  to a complete
 __software__ system specification that is:
