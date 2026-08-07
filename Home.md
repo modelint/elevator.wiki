@@ -40,7 +40,11 @@ this rule and can drive conformance tests across platforms and platform versions
 
 ### The modeling language
 
-To pull off these two feats, we need a modeling language expressly designed for this purpose.
+To pull off these two feats, we need a modeling language expressly designed for this purpose. Not a tool, not
+a graphical notation, or a standard (though these are important!) but a language.
+
+We're using Shlaer-Mellor in our case study because it achieves our stated goals regardless of what tooling,
+notation, or standards you wrap around it.
 
 ## Key components
 
