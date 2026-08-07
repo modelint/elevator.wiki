@@ -4,6 +4,13 @@ So, what does an unambiguous, executable, and platform agnostic statement of a s
 
 That's the objective of this case study.
 
+The example system's purpose is to provide safe, comfortable, and efficient vertical transportation of people and cargo
+in 40+ story buildings.
+
+This particular case is chosen so that any related instructional material can put the focus on the analysis and modeling without having to spend a lot of time explaining the system itself. Most of us experience this kind of system in everyday life.
+
+### Concept to models
+
 This case study proceeds from a natural language statement of system behavioral requirements to a complete
 __software__ system specification that is:
 
