@@ -46,6 +46,13 @@ a graphical notation, or a standard (though these are important!) but a language
 We're using Shlaer-Mellor in our case study because it achieves our stated goals regardless of what tooling,
 notation, or standards you wrap around it.
 
+### The models are AI ready
+
+All of the modeled content is defined as human readable text. We build our models using a simple text editor.
+From there we can use open source tools to generate a diagrams in a variety of notations. 
+While indispensible for human evaluation, AI doesn't care about your diagrams.
+
+
 ## Key components
 
 This case study begins with the [natural language requirements]()
