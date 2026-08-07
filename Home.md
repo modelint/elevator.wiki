@@ -1,6 +1,6 @@
 ## Elevator Case Study Wiki
 
-_This intro is currently being revised.  Your patience is appreciated! - LS 2026-08-6_
+_This intro is currently being revised.  Your patience is appreciated! - LS 2026-08-7_
 
 This case study proceeds from a natural language statement of system behavioral requirements to a complete
 __software__ system specification that is:
