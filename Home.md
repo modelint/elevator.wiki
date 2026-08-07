@@ -1,6 +1,6 @@
 ## Elevator Case Study Wiki
 
-What does an unambiguous, executable, and platform agnostic statement of a system's required behaivor look like?
+So, what does an unambiguous, executable, and platform agnostic statement of a system's required behavior look like?
 
 That's the objective of this case study.
 
