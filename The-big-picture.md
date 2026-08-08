@@ -1,6 +1,6 @@
-### Domain diagram (a platform independent big picture)
+### The elevator system domain diagram
 
-The elevator system is broken down into a set of domains and dependencies.
+The elevator system is broken down into a set of platform independent domains and dependencies.
 
 [Here's the diagram](https://github.com/modelint/elevator/blob/main/elevator-system/domains/domain-diagram-td-8.pdf)
 
