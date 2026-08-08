@@ -3,6 +3,8 @@
 
 ### [The big picture (system domains)](https://github.com/modelint/elevator/wiki/The-big-picture)
 
+#### [Domain diagram]()
+
 #### [[Elevator domain]]
 
 #### [[UI domain]]
