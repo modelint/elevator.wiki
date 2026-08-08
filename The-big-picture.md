@@ -1,6 +1,6 @@
 ### Domain diagram (a platform independent big picture)
 
-We use a domain diagram as our big picture. It provides a system breakdown with properites you won't get wth a
+We use a domain diagram as our big picture. It provides a system breakdown with properties you won't get wth a
 traditional box-in-box functional decomposition bleeding into platform specific boundaries. Instead we identify
 distinct subject matter. A domain is a coherent, self consistent
 set of semantics, information, rules, policies, logic, behavior, synchronization, and computation.
