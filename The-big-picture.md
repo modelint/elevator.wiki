@@ -1,1 +1,19 @@
-text
+### Domain diagram (a platform independent big picture)
+
+We use a domain diagram as our big picture. It provides a system breakdown with properites you won't get wth a
+traditional box-in-box functional decomposition bleeding into platform specific boundaries. Instead we identify
+distinct subject matter. A domain is a coherent, self consistent
+set of semantics, information, rules, policies, logic, behavior, synchronization, and computation.
+
+Linear Algebra is an example of a subject matter. It can be implemented as one or more math libraries locally, in the cloud,
+wherever, but the subject matter can be defined independently of its packaging and implementation.
+
+Any given domain may be fully, partially, or not modeled at all. A domain may be implemented on single,
+or multiple processors, processes, threads, or any other unit of execution.
+
+And while we identify the required domains in a system, we don't necessarily model all of them. We model only where
+we make a critical and valuable contribution to our system's development.
+
+I have created a [series of youtube vidoes]() that provide a deeper exploration and explanation of the
+ideas above.
+
