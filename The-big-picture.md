@@ -18,7 +18,9 @@ to a given floor to service a going up call.
 
 The next layer down consists of multiple general purpose services necessary to support the application and each other. Sometimes these are discovered by factoring them out of the application domain when a general purpose activity is recognized. Often we recognize the need for a service domain from past experience with similar systems.
 
-The 
+The third layer down is the model platform or model execution layer. You can think of it as the ultimate general purpose service in the sense that it knows how to execute all of the modeled domains. The semantics of this domain is the modeling language itself.
+
+The final layer consists of realized (already implemented) domains which represent the technology of the target platform. This includes the software necessary to implement the model execution domain.
 
 We use a domain diagram as our big picture. It provides a system breakdown with properties you won't get wth a
 traditional box-in-box functional decomposition bleeding into platform specific boundaries. Instead we identify
