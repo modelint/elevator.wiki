@@ -16,7 +16,9 @@ In our case this is elevator management. The semantics of this domain have to do
 the relationship between cabins, shafts, floors, doors and so forth. Here you will see behavior like a cabin traveling
 to a given floor to service a going up call.
 
-The next layer down consists of multiple general purpose services necessary to support the application and each other.
+The next layer down consists of multiple general purpose services necessary to support the application and each other. Sometimes these are discovered by factoring them out of the application domain when a general purpose activity is recognized. Often we recognize the need for a service domain from past experience with similar systems.
+
+The 
 
 We use a domain diagram as our big picture. It provides a system breakdown with properties you won't get wth a
 traditional box-in-box functional decomposition bleeding into platform specific boundaries. Instead we identify
