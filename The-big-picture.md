@@ -12,7 +12,11 @@ The diagram is organized as four layers and note that the bottom layer is, in fa
 bottom layers.
 
 The top most layer represents the overall application and is alway a single domain. It represents the business purpose of the system.
-In our case this is elevator management.
+In our case this is elevator management. The semantics of this domain have to do with elevator specific terminology like
+the relationship between cabins, shafts, floors, doors and so forth. Here you will see behavior like a cabin traveling
+to a given floor to service a going up call.
+
+The next layer down consists of multiple general purpose services necessary to support the application and each other.
 
 We use a domain diagram as our big picture. It provides a system breakdown with properties you won't get wth a
 traditional box-in-box functional decomposition bleeding into platform specific boundaries. Instead we identify
