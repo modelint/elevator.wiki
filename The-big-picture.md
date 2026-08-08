@@ -6,7 +6,10 @@ The elevator system is broken down into a set of platform independent domains an
 
 A domain represents a distinct subject matter.
 
-The dashed arrow indicates that a domain requires the capabilities of the domain at the arrowhead.
+The dashed arrow indicates that a domain requires the capabilities of the domain on the arrowhead.
+
+The diagram is organized as four layers and note that the bottom layer is, in fact, platform specific. There are many possible
+bottom layers.
 
 We use a domain diagram as our big picture. It provides a system breakdown with properties you won't get wth a
 traditional box-in-box functional decomposition bleeding into platform specific boundaries. Instead we identify
