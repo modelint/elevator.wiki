@@ -54,7 +54,7 @@ While indispensable for human evaluation, AI doesn't care about your diagrams.
 
 ### Enough reading, let's go look at the models!
 
-[The initial requirements]()
+[[The requirements]]
 
 [The big picture of the system]()
 
