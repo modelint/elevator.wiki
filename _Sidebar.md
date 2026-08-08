@@ -1,7 +1,7 @@
 ### [[The requirements]]
 ---
 
-### [[The big picture]]
+### [The big picture (domain diagram)]()
 
 ---
 
