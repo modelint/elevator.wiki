@@ -1,5 +1,7 @@
 ### The elevator system domain diagram
 
+_This wiki page is very much under construction — LS 2026-7-8_
+
 The elevator system is broken down into a set of platform independent domains and dependencies.
 
 [Here's the diagram](https://github.com/modelint/elevator/blob/main/elevator-system/domains/domain-diagram-td-8.pdf)
