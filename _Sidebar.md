@@ -1,7 +1,7 @@
 ### [[The requirements]]
 ---
 
-### [[Domains]]
+### [[The big picture]]
 
 ---
 
