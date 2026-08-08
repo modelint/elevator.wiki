@@ -7,4 +7,4 @@ They are in fact adequate to accomplish that task which is what we need for the 
 A key take away is that the natural language requirements necessary to fuel the development
 of a detailed executable model that grapples with serious system issues need not be voluminous.
 
-[Here's the pdf]().
+[Here's the pdf](https://github.com/modelint/elevator/blob/main/elevator-system/requirements/elevator_system_requirements.pdf).
