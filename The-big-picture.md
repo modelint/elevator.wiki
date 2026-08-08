@@ -1,5 +1,13 @@
 ### Domain diagram (a platform independent big picture)
 
+The elevator system is broken down into a set of domains and dependencies.
+
+[Here's the diagram](https://github.com/modelint/elevator/blob/main/elevator-system/domains/domain-diagram-td-8.pdf)
+
+A domain represents a distinct subject matter.
+
+The dashed arrow indicates that a domain requires the capabilities of the domain at the arrowhead.
+
 We use a domain diagram as our big picture. It provides a system breakdown with properties you won't get wth a
 traditional box-in-box functional decomposition bleeding into platform specific boundaries. Instead we identify
 distinct subject matter. A domain is a coherent, self consistent
