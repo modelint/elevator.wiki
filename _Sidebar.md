@@ -3,6 +3,14 @@
 
 ### [The big picture (domain diagram)](https://github.com/modelint/elevator/wiki/The-big-picture)
 
+#### [[Elevator domain]]
+
+#### [[UI domain]]
+
+#### [[Transport domain]]
+
+#### [[Signal IO domain]]
+
 ---
 
 ## Elevator Management Domain
@@ -79,14 +87,6 @@
 
 ---
 
-## Supporting Domains
 
-#### [[UI domain]]
-
-#### [[Transport domain]]
-
-#### [[Signal IO domain]]
-
----
 
 ### [[Resources]]
