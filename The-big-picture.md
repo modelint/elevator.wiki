@@ -13,7 +13,7 @@ The dashed arrow indicates that a domain requires the capabilities of the domain
 The diagram is organized as four layers and note that the bottom layer is, in fact, platform specific. There are many possible
 bottom layers.
 
-Layers are conceptual. Domains are not hierarchical and not really layers.  They are a graph of nodes. Dependencies are directional.
+Layers are conceptual. Domains are not hierarchical and not really layers.  They are a simply a graph of nodes with directional dependencies.
 But they are roughly grouped as layers for descriptive purposes.
 
 The top most layer represents the overall application and is alway a single domain. It represents the business purpose of the system.
