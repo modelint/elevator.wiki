@@ -6,7 +6,7 @@ We define a high level view of our entire software system not as a hierarchy tha
 
 One benefit to this approach is that the domain boundaries are relatively unaffected by any platform specific implementation. So as the software architecture and other aspects of the software and hardware design evolve or spin off to multiple products or deployments, the domain chart remains stable.  Other benefits to this approach as well as an entertaining exploration of the elevator domain diagram are detailed [in this video](https://youtu.be/UGGqfCVa5xQ?si=RKYDHeThnvS4VYiR).
 
-A domain represents a distinct subject matter shown in the diagram as a folder.
+A domain represents a distinct subject matter shown in the diagram as a SysML V2 package symbol.
 
 
 
