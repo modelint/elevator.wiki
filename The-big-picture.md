@@ -12,13 +12,13 @@ A domain is a distinct subject matter with its own specialized vocabulary, inter
 synchronization and computation. Linear Algebra is an example of a subject matter. It can be implemented as one or more math libraries locally, in the cloud,
 wherever, but the subject matter can be defined independently of its packaging and implementation. You would not expect any change in the implementation to change the semantics or rules of Linear Algebra.
 
-Any given domain may be fully, partially, or not modeled at all. A domain may be implemented on single,
+Any given domain may be fully, partially, or not modeled at all. A domain may be realized on single,
 or multiple processors, processes, threads, or any other unit of execution.
 
 And while we identify the required domains in a system, we don't necessarily model all of them. We model only where
 we make a critical and valuable contribution to our system's development.
 
-A domain represents a distinct subject matter shown in the diagram as a SysML V2 package symbol.
+The diagram uses the SysML V2 package notation to represent a domain.
 
 #### Dependencies (Bridges)
 
