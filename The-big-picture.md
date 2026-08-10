@@ -20,7 +20,7 @@ we make a critical and valuable contribution to our system's development.
 
 The diagram uses the SysML V2 package notation to represent a domain.
 
-#### Dependencies (Bridges)
+#### Dependencies between domains
 
 
 
