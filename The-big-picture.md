@@ -24,7 +24,7 @@ The diagram uses the SysML v2 package notation to represent a domain.
 
 #### Dependencies between domains
 
-The dashed arrow indicates that a domain requires the capabilities of the domain designated by the arrowhead. For example, the arrow from the UI to the Signal I/O domain indicates that the UI requires the ability to interact with physical lights and buttons via input and output signals in order to interact with passengers. The arrow from the Elevator Management to the Transport domains indicates that a cabin dispatched to some floor requires safe and comfortable motorized transport.
+The dashed arrow indicates that a domain requires the capabilities of the domain designated by the arrowhead. For example, the arrow from the UI to the Signal IO domain indicates that the UI requires the ability to interact with physical lights and buttons via input and output signals in order to interact with passengers. The arrow from the Elevator Management to the Transport domains indicates that a cabin dispatched to some floor requires safe and comfortable motorized transport.
 
 We call this dependency a _bridge_ in the Shlaer-Mellor methodology, represented in the diagram with the SysML v2 dependency notation.
 
