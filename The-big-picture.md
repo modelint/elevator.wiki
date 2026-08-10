@@ -36,7 +36,7 @@ bottom layers.
 Layers are conceptual. Domains are not hierarchical and not really layers.  They are a simply a graph of nodes with directional dependencies.
 But they are roughly grouped as layers for descriptive purposes.
 
-The top most layer represents the overall application and is alway a single domain. It represents the business purpose of the system.
+The top-most layer represents the overall application and is alway a single domain. It represents the business purpose of the system.
 In our case this is elevator management. The semantics of this domain have to do with elevator specific terminology like
 the relationship between cabins, shafts, floors, doors and so forth. Here you will see behavior like a cabin traveling
 to a given floor to service a going up call.
