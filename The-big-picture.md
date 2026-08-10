@@ -22,9 +22,10 @@ The diagram uses the SysML V2 package notation to represent a domain.
 
 #### Dependencies between domains
 
+The dashed arrow indicates that a domain requires the capabilities of the domain designated by the arrowhead.
 
 
-The dashed arrow indicates that a domain requires the capabilities of the domain on the arrowhead.
+#### Conceptual layers
 
 The diagram is organized as four layers and note that the bottom layer is, in fact, platform specific. There are many possible
 bottom layers.
