@@ -22,7 +22,7 @@ The diagram uses the SysML V2 package notation to represent a domain.
 
 #### Dependencies between domains
 
-The dashed arrow indicates that a domain requires the capabilities of the domain designated by the arrowhead.
+The dashed arrow indicates that a domain requires the capabilities of the domain designated by the arrowhead. For example, the arrow from the UI to the Signal I/O domain indicates that the UI requires the ability to interact with physical lights and buttons via input and output signals in order to interact with passengers.
 
 
 #### Conceptual layers
