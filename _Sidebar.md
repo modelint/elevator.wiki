@@ -17,6 +17,8 @@
 
 #### [[UI]]
 
+#### [[Bridge descriptions]]
+
 ---
 
 ## Elevator Management Models
