@@ -46,6 +46,4 @@ or multiple processors, processes, threads, or any other unit of execution.
 And while we identify the required domains in a system, we don't necessarily model all of them. We model only where
 we make a critical and valuable contribution to our system's development.
 
-I have created a [series of youtube vidoes]() that provide a deeper exploration and explanation of the
-ideas above.
 
