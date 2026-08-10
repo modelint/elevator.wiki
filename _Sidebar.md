@@ -9,7 +9,7 @@
 
 ### Domain descriptions
 
-#### [[Elevator domain]]
+#### [[Elevator management domain]]
 
 #### [[UI domain]]
 
@@ -19,7 +19,7 @@
 
 ---
 
-## Elevator Management Domain
+## Elevator Management Models
 
 #### [[Document Register]]
 
