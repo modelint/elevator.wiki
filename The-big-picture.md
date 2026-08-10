@@ -20,7 +20,7 @@ we make a critical and valuable contribution to our system's development.
 
 Domains, like all Shlaer-Mellor model elements, are non-hierarchical. You cannot define a domain inside a domain.
 
-_Not being able to put a thing inside a thing of the same type might seem counterintuitive, but it's an intentional feature of the methodology, not a bug._
+_Not being able to put a thing inside a thing of the same type might seem counterintuitive, but it's an intentional feature of the methodology, not a bug.  [This video](https://youtu.be/ZE6RQCQlS3U?si=cUwNXrHTO1rWRr9U) discusses the whole systems engineering box-in-box problem._
 
 The diagram uses the SysML V2 package notation to represent a domain.
 
