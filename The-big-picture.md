@@ -4,7 +4,7 @@ _This wiki page is very much under construction — LS 2026-8-10_
 
 We define a high level view of our entire software system not as a hierarchy that breaks down box-in-box style, but as a flat graph of interdependent subject matters called a [domain diagram](https://github.com/modelint/elevator/blob/main/elevator-system/domains/Domain%20Chart.pdf).
 
-One benefit to this approach is that the domain boundaries are relatively unaffected by any platform specific implementation. So as the software architecture and other aspects of the software and hardware design evolve or spin off to multiple products or deployments, the domain chart remains stable.
+One benefit to this approach is that the domain boundaries are relatively unaffected by any platform specific implementation. So as the software architecture and other aspects of the software and hardware design evolve or spin off to multiple products or deployments, the domain chart remains stable.  Other benefits to this approach are detailed in this video.
 
 
 The elevator system is broken down into a set of platform independent domains and dependencies.
