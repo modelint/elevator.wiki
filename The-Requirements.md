@@ -7,6 +7,10 @@ They are in fact adequate to accomplish that task which is what we need for the 
 A key take away is that the natural language requirements necessary to fuel the development
 of a detailed executable model that grapples with serious system issues need not be voluminous.
 
+_For some context, the below requirements are taken from a course exercise where the students are expected
+to take a first stab at the domains (distinct subject matter) necessary to define all software necessary 
+to manage the elevator system._
+
 ---
 
 # Elevator Preliminary Requirements
