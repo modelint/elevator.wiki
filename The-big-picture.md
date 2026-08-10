@@ -4,10 +4,10 @@ _This wiki page is very much under construction — LS 2026-8-10_
 
 We define a high level view of our entire software system not as a hierarchy that breaks down box-in-box style, but as a flat graph of interdependent subject matters called a [domain diagram](https://github.com/modelint/elevator/blob/main/elevator-system/domains/Domain%20Chart.pdf).
 
+One benefit to this approach is that the domain boundaries are relatively unaffected by any platform specific implementation.
+
 
 The elevator system is broken down into a set of platform independent domains and dependencies.
-
-[Here's the diagram](https://github.com/modelint/elevator/blob/main/elevator-system/domains/Domain%20Chart.pdf)
 
 A domain represents a distinct subject matter.
 
