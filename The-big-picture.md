@@ -6,7 +6,7 @@ One benefit to this approach is that the domain boundaries are relatively unaffe
 
 #### What is a domain?
 
-A domain is a distinct subject matter with its own specialized vocabulary, internally consistent logic, behavior,
+A domain is a distinct subject matter with its own specialized vocabulary (information), internally consistent logic, behavior,
 synchronization and computation. Linear Algebra is an example of a subject matter. It can be implemented as one or more math libraries locally, in the cloud,
 wherever, but the subject matter can be defined independently of its packaging and implementation. You would not expect any change in the implementation to change the semantics or rules of Linear Algebra.
 
