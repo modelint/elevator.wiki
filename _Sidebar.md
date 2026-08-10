@@ -1,7 +1,11 @@
 ### [[The requirements]]
 ---
 
+### System Domains
+
 ### [The big picture](https://github.com/modelint/elevator/wiki/The-big-picture)
+
+### Domain descriptions
 
 #### [Domain diagram](https://github.com/modelint/elevator/blob/main/elevator-system/domains/domain-diagram-td-8.pdf)
 
