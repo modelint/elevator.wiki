@@ -9,13 +9,13 @@
 
 ### Domain descriptions
 
-#### [[Elevator management domain]]
+#### [[Elevator management]]
 
-#### [[UI domain]]
+#### [[UI]]
 
-#### [[Transport domain]]
+#### [[Transport]]
 
-#### [[Signal IO domain]]
+#### [[Signal IO]]
 
 ---
 
