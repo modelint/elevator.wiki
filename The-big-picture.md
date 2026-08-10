@@ -26,6 +26,8 @@ The diagram uses the SysML v2 package notation to represent a domain.
 
 The dashed arrow indicates that a domain requires the capabilities of the domain designated by the arrowhead. For example, the arrow from the UI to the Signal I/O domain indicates that the UI requires the ability to interact with physical lights and buttons via input and output signals in order to interact with passengers. The arrow from the Elevator Management to the Transport domains indicates that a cabin dispatched to some floor requires safe and comfortable motorized transport.
 
+The diagram uses the SysML v2 dependency notation to represent a domain.
+
 #### Conceptual layers
 
 The diagram is organized as four layers and note that the bottom layer is, in fact, platform specific. There are many possible
