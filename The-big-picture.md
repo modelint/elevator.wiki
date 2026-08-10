@@ -18,12 +18,15 @@ or multiple processors, processes, threads, or any other unit of execution.
 And while we identify the required domains in a system, we don't necessarily model all of them. We model only where
 we make a critical and valuable contribution to our system's development.
 
+Domains, like all Shlaer-Mellor model elements, are non-hierarchical. You cannot define a domain inside a domain.
+
+_Not being able to put a thing inside a thing of the same type might seem counterintuitive, but it's a feature of the methodology, not a bug_
+
 The diagram uses the SysML V2 package notation to represent a domain.
 
 #### Dependencies between domains
 
-The dashed arrow indicates that a domain requires the capabilities of the domain designated by the arrowhead. For example, the arrow from the UI to the Signal I/O domain indicates that the UI requires the ability to interact with physical lights and buttons via input and output signals in order to interact with passengers.
-
+The dashed arrow indicates that a domain requires the capabilities of the domain designated by the arrowhead. For example, the arrow from the UI to the Signal I/O domain indicates that the UI requires the ability to interact with physical lights and buttons via input and output signals in order to interact with passengers. The arrow from the Elevator Management to the Transport domains indicates that a cabin dispatched to some floor requires safe and comfortable motorized transport.
 
 #### Conceptual layers
 
