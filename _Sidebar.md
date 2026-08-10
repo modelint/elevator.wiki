@@ -5,7 +5,7 @@
 
 #### [The big picture](https://github.com/modelint/elevator/wiki/The-big-picture)
 
-#### [Domain diagram](https://github.com/modelint/elevator/blob/main/elevator-system/domains/domain-diagram-td-8.pdf)
+#### [Domain diagram](https://github.com/modelint/elevator/blob/main/elevator-system/domains/Domain%20Chart.pdf)
 
 ### Domain descriptions
 
