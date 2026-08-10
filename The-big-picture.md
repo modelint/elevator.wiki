@@ -3,7 +3,7 @@
 _This wiki page is very much under construction — LS 2026-8-10_
 
 We define a high level view of our entire software system not as a hierarchy that breaks down into
-boxes in boxes, but as a network of interdependent subject matter called domains.
+boxes in boxes, but as a flat graph of interdependent subject matter called a [[domain diagram]].
 
 
 The elevator system is broken down into a set of platform independent domains and dependencies.
