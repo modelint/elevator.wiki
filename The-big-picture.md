@@ -6,7 +6,17 @@ We define a high level view of our entire software system not as a hierarchy tha
 
 One benefit to this approach is that the domain boundaries are relatively unaffected by any platform specific implementation. So as the software architecture and other aspects of the software and hardware design evolve or spin off to multiple products or deployments, the domain chart remains stable.  Other benefits to this approach as well as an entertaining exploration of the elevator domain diagram are detailed [in this video](https://youtu.be/UGGqfCVa5xQ?si=RKYDHeThnvS4VYiR).
 
-#### Domain
+#### Domains
+
+A domain is a distinct subject matter with its own specialized vocabulary, internally consistent logic, behavior,
+synchronization and computation. Linear Algebra is an example of a subject matter. It can be implemented as one or more math libraries locally, in the cloud,
+wherever, but the subject matter can be defined independently of its packaging and implementation. You would not expect any change in the implementation to change the semantics or rules of Linear Algebra.
+
+Any given domain may be fully, partially, or not modeled at all. A domain may be implemented on single,
+or multiple processors, processes, threads, or any other unit of execution.
+
+And while we identify the required domains in a system, we don't necessarily model all of them. We model only where
+we make a critical and valuable contribution to our system's development.
 
 A domain represents a distinct subject matter shown in the diagram as a SysML V2 package symbol.
 
@@ -33,18 +43,6 @@ The third layer down is the model platform or model execution layer. You can thi
 
 The final layer consists of realized (already implemented) domains which represent the technology of the target platform. This includes the software necessary to implement the model execution domain.
 
-We use a domain diagram as our big picture. It provides a system breakdown with properties you won't get wth a
-traditional box-in-box functional decomposition bleeding into platform specific boundaries. Instead we identify
-distinct subject matter. A domain is a coherent, self consistent
-set of semantics, information, rules, policies, logic, behavior, synchronization, and computation.
 
-Linear Algebra is an example of a subject matter. It can be implemented as one or more math libraries locally, in the cloud,
-wherever, but the subject matter can be defined independently of its packaging and implementation.
-
-Any given domain may be fully, partially, or not modeled at all. A domain may be implemented on single,
-or multiple processors, processes, threads, or any other unit of execution.
-
-And while we identify the required domains in a system, we don't necessarily model all of them. We model only where
-we make a critical and valuable contribution to our system's development.
 
 
