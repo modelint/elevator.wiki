@@ -11,9 +11,7 @@ of a detailed executable model that grapples with serious system issues need not
 
 # Elevator Preliminary Requirements
 
-*Mark Swenson*
-
-Here is a first stab at the primary requirements for our new elevator application.
+Here is a first stab at the primary requirements for our new elevator system.
 
 ## Inside the cabin
 
