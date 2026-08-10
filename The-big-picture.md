@@ -2,6 +2,10 @@
 
 _This wiki page is very much under construction — LS 2026-8-10_
 
+We define a high level view of our entire software system not as a hierarchy that breaks down into
+boxes in boxes, but as a network of interdependent subject matter called domains.
+
+
 The elevator system is broken down into a set of platform independent domains and dependencies.
 
 [Here's the diagram](https://github.com/modelint/elevator/blob/main/elevator-system/domains/Domain%20Chart.pdf)
