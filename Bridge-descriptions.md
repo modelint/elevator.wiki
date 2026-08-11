@@ -16,6 +16,8 @@ The ability to activate and deactivate lights and any other physical user announ
 
 #### UI -> UI Toolkit
 
+The administrative interface is managed with some kind of screen/keyboard interface running in a browser or app. The UI Toolkit provides the various widgets, displays, commands, and user event management to realize this interface. The UI domain defines the user experience in terms of platform independent displays, commands, panels and so forth. If a completely different UI Toolkit is swapped in, the user experience defiend by the UI should not be impacted.
+
 #### EVMAN -> SIO
 
 #### Modeled domains -> MX
