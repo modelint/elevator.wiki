@@ -6,6 +6,10 @@ So EVMAN depends on TRANS to run the motors and manage that motion: computing th
 
 How TRANS performs its task of is no interest to the EVMAN domain. For example, whether TRANS uses lookup tables or computes motion on the fly or some combination has no impact on the internal workings of, or interaction with, the EVMAN domain.
 
+#### TRANS -> SIO
+
+
+
 #### UI -> SIO
 
 #### UI -> UI Toolkit
