@@ -2,7 +2,7 @@ In the context of a specific project as specified on a domain diagram, a domain 
 
 In this sense you can imagine the arrows on the domain diagram showing the flow of requirements originating in the fundamental application domain down through the required services ultimately landing on a specific execution platform.
 
-Here we describe each such dependency represented on the Elevator Case Study domain diagram.
+Here we describe each such dependency represented on the Elevator Case Study [domain diagram](https://github.com/modelint/elevator/blob/main/elevator-system/domains/Domain%20Chart.pdf).
 
 #### EVMAN -> TRANS
 
