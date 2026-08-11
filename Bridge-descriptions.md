@@ -20,8 +20,18 @@ The administrative interface is managed with some kind of screen/keyboard interf
 
 #### EVMAN -> SIO
 
+The open closed status of the door is detected via sensors and the command to open and close is managed with some sort of actuator. SIO manage converts detected signals to door status and mediates commands out to the door hardware.
+
+If the door interface hardware changes, SIO insulates EVMAN from any impact. Also SIO removes the need for any polling by EVMAN so that EVMAN is entirely event driven.
+
 #### Modeled domains -> MX
 
+The domains fully or partially modeled with Shlaer-Mellor have their data, synchronization and state behavior, and computations managed and executed by the MX domain.
+
+The MX insulates the models from any platform specific concerns such as the data architecture, run-time execution implementation, operating system, programming language and so forth. So switching the python MX out for an embedded C MX won't require any changes to the models.
+
 #### MX -> Python 3.13
+
+The models can be used with any MX that implements the Shlaer-Mellor metamodel.
 
 
