@@ -12,6 +12,8 @@ Communication with the motors and any related sensors or actuators necessary to 
 
 #### UI -> SIO
 
+The ability to activate and deactivate lights and any other physical user announcements is provided by SIO. SIO also detects button presses and any other physical passenger input.
+
 #### UI -> UI Toolkit
 
 #### EVMAN -> SIO
