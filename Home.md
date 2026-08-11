@@ -56,6 +56,6 @@ While indispensable for human evaluation, AI doesn't care about your diagrams.
 
 [[The requirements]]
 
-[The big picture of the system](https://github.com/modelint/elevator/wiki/The-big-picture)
+[[The big picture]]
 
 [[The models]]
