@@ -1,5 +1,3 @@
-### Modeling a domain
-
 The exedutable models of a domain are defined as three interconnecting facets:
 
 - a single class model (organized into one or more subsystems)
