@@ -14,22 +14,9 @@ How TRANS performs its task is of no interest to the EVMAN domain. For example, 
 
 #### EVMAN -> UI
 
-EVMAN depends on UI to make the state of the system visible to passengers and administrators, and to deliver passenger intent back. The division of labor is that EVMAN reports *what happened* and UI decides *how to show it*. EVMAN has no notion of a lamp, a chime, a panel or a screen. It knows that a floor request was serviced or that a Cabin arrived, and it says so. Whether that becomes an extinguished button, a spoken announcement or a line on an administrator's dashboard is entirely UI's business.
+EVMAN depends on UI to make the state of the system visible to passengers and administrators, and to deliver passenger intent back. The division of labor is that EVMAN reports *what happened* and UI decides *how to show it*. EVMAN has no notion of a lamp, a chime, a panel or a screen. It knows that a floor request was serviced or that a Cabin arrived, and it says so. Whether that becomes an unlit button, a spoken announcement or a line on an administrator's dashboard is entirely the UI's business.
 
-That separation is what makes the UI replaceable. Elevator 2 had several UI's built for it over the years, and none of that variation should reach back into EVMAN.
-
-EVMAN announces the following to UI explicitly:
-
-| Event | Parameters | Meaning |
-|---|---|---|
-| Set destination | dest | A destination has been established for the Cabin |
-| Clear floor request | bank, floor, dir | A pending floor request has been serviced and its indicator can be cleared |
-| Cabin arrived | shaft, direction | A Cabin has arrived and is available to board, along with the direction it will travel |
-| Passing floor | floor | The Cabin has passed a floor, for position display |
-
-A further set of announcements is raised implicitly, on entry to a state, rather than by an explicit action. Entering the Clear stop request state of Accessible Shaft Level notifies UI, as does each state of the Door lifecycle: Door opening, Door open, Door closing and Door closed. The opening and closing announcements go to SIO as well, since the same state entry that tells UI to show motion tells the hardware to produce it.
-
-Note that the inbound half of this bridge, where a passenger's button press becomes a request that EVMAN services, is not yet declared in the domain's external specification. SIO detects the press and UI turns it into a request, but the path from there into EVMAN is described only in prose. That EVMAN later sends Clear floor request implies UI told it about the press to begin with.
+That separation is what makes the UI replaceable. Prior versions of the Elevator Case Study had several UI's built for it over the years, and none of that variation intruded back into EVMAN.
 
 #### TRANS -> SIO
 
