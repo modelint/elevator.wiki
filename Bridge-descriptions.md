@@ -1,8 +1,8 @@
 In the context of a specific project as specified on a domain diagram, a domain can make the assumption that another domain will supply services.  These services enable the requiring domain to fullfill its purpose. In the Shlaer-Mellor methodology, this dependency is known as a _bridge_. The requiring domain is often called a _client domain_ with respect to some _service domain_. But this usage of the terms 'client' and 'service' should not be confused with their many implementation definitions. Here we are simply referring to the idea that one domain imposes requirements on another.  In fact, multiple client domains may collectively impose requirements on a common service domain such as the case with the Signal IO (SIO) domain which both in this case study and in many other projects (see [Models to Code](https://www.modelstocode.com)) has its requirements shaped by multiple client domains.
 
+In this sense you can imagine the arrows on the domain diagram showing the flow of requirements originating in the fundamental application domain down through the required services ultimately landing on a specific execution platform.
 
-
-A Shlaer-Mellor bridge from one domain to another specifies a dependency on a set of services. The domain that requires the services 
+Here we describe each such dependency represented on the Elevator Case Study domain diagram.
 
 #### EVMAN -> TRANS
 
