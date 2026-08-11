@@ -7,7 +7,7 @@
 
 #### [Domain diagram](https://github.com/modelint/elevator/blob/main/elevator-system/domains/Domain%20Chart.pdf)
 
-### Domain descriptions
+### Domains
 
 #### [[Elevator management]]
 
