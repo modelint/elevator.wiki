@@ -1,3 +1,9 @@
+A domain can make the assumption that some other domain will supply services.  These services enable the requiring domain to fullfill its purpose. In the Shlaer-Mellor methodology, this dependnecy is known as a _bridge_.
+
+
+
+A Shlaer-Mellor bridge from one domain to another specifies a dependency on a set of services. The domain that requires the services 
+
 #### EVMAN -> TRANS
 
 When EVMAN dispatches a Cabin, it knows the shaft and the start and end floors. EVMAN works in discrete, symbolic terms: this Cabin, from that Floor, to that one. TRANS works in continuous physical terms: meters, seconds, m/s². EVMAN names the endpoints and TRANS is responsible for the motion between them.
