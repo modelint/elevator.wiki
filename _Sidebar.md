@@ -25,7 +25,7 @@
 
 ---
 
-## The Elevator Management Domain
+## Elevator Management
 
 #### [[Document Register]]
 
