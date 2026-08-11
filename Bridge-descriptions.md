@@ -4,6 +4,8 @@ When EVMAN dispatches a Cabin, it knows the shaft and start and end floor destin
 
 So EVMAN depends on TRANS to run the motors and manage that motion: computing the acceleration and jerk profile that keeps the ride within the passenger comfort constraints, and supplying the forces required to move the mass of the loaded Cabin along that profile, so that the Cabin arrives safely. EVMAN must be notified when transport is complete, unachievable, or failed. The current location of the cabin, to the nearest floor, must also be provided to EVMAN.  It is assumed that the doors will provide their own internal motor control to open and close. But if, for some reason, the requirements change and the door motors must be driven to open and close, TRANS should assume that service as well.
 
+How TRANS performs its task of is no interest to the EVMAN domain. For example, whether TRANS uses lookup tables or computes motion on the fly or some combination has no impact on the internal workings of or interaction with the EVMAN domain.
+
 #### UI -> SIO
 
 #### UI -> UI Toolkit
