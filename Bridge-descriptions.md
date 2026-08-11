@@ -32,6 +32,6 @@ The MX insulates the models from any platform specific concerns such as the data
 
 #### MX -> Python 3.13
 
-The models can be used with any MX that implements the Shlaer-Mellor metamodel.
+The models can be used with any MX that implements the Shlaer-Mellor metamodel. This case study has been implemented on various MX's over the years, but is currently maintained on the Blueprint MX which is implemented in Python 3.13.
 
 
