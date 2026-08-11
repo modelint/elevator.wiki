@@ -23,7 +23,7 @@
 
 ### The Models
 
-### [[The models]]
+### [[Modeling a domain]]
 
 ---
 
