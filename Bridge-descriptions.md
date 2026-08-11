@@ -8,7 +8,7 @@ How TRANS performs its task of is no interest to the EVMAN domain. For example, 
 
 #### TRANS -> SIO
 
-
+Communication with the motors and any related sensors or actuators necessary to manage and monitor movement is provided by the SIO domain.
 
 #### UI -> SIO
 
