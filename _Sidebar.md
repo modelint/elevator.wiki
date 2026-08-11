@@ -17,7 +17,7 @@
 
 #### [[UI]]
 
-#### [[Bridge descriptions]]
+#### [[Bridges between domains]]
 
 ---
 
