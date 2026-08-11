@@ -1,10 +1,29 @@
 #### EVMAN -> TRANS
 
-When EVMAN dispatches a Cabin, it knows the shaft and start and end floor destinations. EVMAN works in discrete, symbolic terms: this Cabin, from that Floor, to that one. TRANS works in continuous physical terms: meters, seconds, m/s². EVMAN names the endpoints and TRANS is responsible for the motion between them.
+When EVMAN dispatches a Cabin, it knows the shaft and the start and end floors. EVMAN works in discrete, symbolic terms: this Cabin, from that Floor, to that one. TRANS works in continuous physical terms: meters, seconds, m/s². EVMAN names the endpoints and TRANS is responsible for the motion between them.
 
-So EVMAN depends on TRANS to run the motors and manage that motion: computing the acceleration and jerk profile that keeps the ride within the passenger comfort constraints, and supplying the forces required to move the mass of the loaded Cabin along that profile, so that the Cabin arrives safely. EVMAN must be notified when transport is complete, unachievable, or failed. The current location of the cabin, to the nearest floor, must also be provided to EVMAN.  It is assumed that the doors will provide their own internal motor control to open and close. But if, for some reason, the requirements change and the door motors must be driven to open and close, TRANS should assume that service as well.
+So EVMAN depends on TRANS to run the motors and manage that motion: computing the acceleration and jerk profile that keeps the ride within the passenger comfort constraints, and supplying the forces required to move the mass of the loaded Cabin along that profile, so that the Cabin arrives safely. EVMAN must be notified when transport is complete, unachievable, or failed. The current location of the Cabin, to the nearest floor, must also be provided to EVMAN. It is assumed that the doors will provide their own internal motor control to open and close. But if, for some reason, the requirements change and the door motors must be driven to open and close, TRANS should assume that service as well.
 
-How TRANS performs its task of is no interest to the EVMAN domain. For example, whether TRANS uses lookup tables or computes motion on the fly or some combination has no impact on the internal workings of, or interaction with, the EVMAN domain.
+How TRANS performs its task is of no interest to the EVMAN domain. For example, whether TRANS uses lookup tables or computes motion on the fly or some combination has no impact on the internal workings of, or interaction with, the EVMAN domain.
+
+#### EVMAN -> UI
+
+EVMAN depends on UI to make the state of the system visible to passengers and administrators, and to deliver passenger intent back. The division of labor is that EVMAN reports *what happened* and UI decides *how to show it*. EVMAN has no notion of a lamp, a chime, a panel or a screen. It knows that a floor request was serviced or that a Cabin arrived, and it says so. Whether that becomes an extinguished button, a spoken announcement or a line on an administrator's dashboard is entirely UI's business.
+
+That separation is what makes the UI replaceable. Elevator 2 had several UI's built for it over the years, and none of that variation should reach back into EVMAN.
+
+EVMAN announces the following to UI explicitly:
+
+| Event | Parameters | Meaning |
+|---|---|---|
+| Set destination | dest | A destination has been established for the Cabin |
+| Clear floor request | bank, floor, dir | A pending floor request has been serviced and its indicator can be cleared |
+| Cabin arrived | shaft, direction | A Cabin has arrived and is available to board, along with the direction it will travel |
+| Passing floor | floor | The Cabin has passed a floor, for position display |
+
+A further set of announcements is raised implicitly, on entry to a state, rather than by an explicit action. Entering the Clear stop request state of Accessible Shaft Level notifies UI, as does each state of the Door lifecycle: Door opening, Door open, Door closing and Door closed. The opening and closing announcements go to SIO as well, since the same state entry that tells UI to show motion tells the hardware to produce it.
+
+Note that the inbound half of this bridge, where a passenger's button press becomes a request that EVMAN services, is not yet declared in the domain's external specification. SIO detects the press and UI turns it into a request, but the path from there into EVMAN is described only in prose. That EVMAN later sends Clear floor request implies UI told it about the press to begin with.
 
 #### TRANS -> SIO
 
@@ -16,11 +35,11 @@ The ability to activate and deactivate lights and any other physical user announ
 
 #### UI -> UI Toolkit
 
-The administrative interface is managed with some kind of screen/keyboard interface running in a browser or app. The UI Toolkit provides the various widgets, displays, commands, and user event management to realize this interface. The UI domain defines the user experience in terms of platform independent displays, commands, panels and so forth. If a completely different UI Toolkit is swapped in, the user experience defiend by the UI should not be impacted.
+The administrative interface is managed with some kind of screen/keyboard interface running in a browser or app. The UI Toolkit provides the various widgets, displays, commands, and user event management to realize this interface. The UI domain defines the user experience in terms of platform independent displays, commands, panels and so forth. If a completely different UI Toolkit is swapped in, the user experience defined by the UI should not be impacted.
 
 #### EVMAN -> SIO
 
-The open closed status of the door is detected via sensors and the command to open and close is managed with some sort of actuator. SIO manage converts detected signals to door status and mediates commands out to the door hardware.
+The open/closed status of the door is detected via sensors and the command to open and close is managed with some sort of actuator. SIO converts detected signals to door status and mediates commands out to the door hardware.
 
 If the door interface hardware changes, SIO insulates EVMAN from any impact. Also SIO removes the need for any polling by EVMAN so that EVMAN is entirely event driven.
 
