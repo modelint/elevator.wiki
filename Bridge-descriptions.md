@@ -1,4 +1,4 @@
-A domain can make the assumption that some other domain will supply services.  These services enable the requiring domain to fullfill its purpose. In the Shlaer-Mellor methodology, this dependnecy is known as a _bridge_.
+In the context of a specific project as specified on a domain diagram, a domain can make the assumption that some other domain will supply services.  These services enable the requiring domain to fullfill its purpose. In the Shlaer-Mellor methodology, this dependency is known as a _bridge_. The requiring domain is often called a _client domain_ with respect to some _service domain_. But this usage of the terms client and service should not be confused with their common implementation meanings.
 
 
 
