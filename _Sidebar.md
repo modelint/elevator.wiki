@@ -59,7 +59,7 @@
 + [[Top Bank Level]]
 + [[Transfer]]
 
-#### [Methods](https://github.com/modelint/elevator/tree/main/elevator/elevator-management/elevator/methods)
+#### [Methods](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/methods)
 
 #### Relationships
 + [[R1]]
