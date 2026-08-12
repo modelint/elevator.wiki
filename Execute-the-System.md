@@ -49,7 +49,9 @@ We do this with a .yaml file.
 
 In this form of the command, only a single domain database is generated, `EVMAN.ral` in this case. That types yaml file on the end maps a model level type like `Distance` to an implementation type like `float`. That last part is a standin hack that will be replaced by a more powerful type mapping system, but it gets the job done for now.
 
-###
+### 4 Execute the models!
+
+Now that we have our elevator management domain repository populated with real world elevator data alongside our models in a separate database we can execute our system interactively using the model debugger (mdb) module which drives the model execution (mx) module.
 
 
 
