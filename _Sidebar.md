@@ -33,7 +33,7 @@
 
 ### Technical Notes
 
-#### [5 Floor select algorithm](https://github.com/modelint/elevator/blob/main/elevator-system/elevator-management-domain/elevator-subsystem/docs/technical-notes/Floor%20select%20algorithm%20tn_1%20v3_0.pdf)
+#### [tn1 Floor select algorithm](https://github.com/modelint/elevator/blob/main/elevator-system/elevator-management-domain/elevator-subsystem/docs/technical-notes/Floor%20select%20algorithm%20tn_1%20v3_0.pdf)
 
 #### [6 Bank select algorithm](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/docs/technical-notes/tn_6_Bank_select_algorithm.pdf)
 
