@@ -59,8 +59,6 @@
 + [[Top Bank Level]]
 + [[Transfer]]
 
-#### [Methods](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/methods)
-
 #### Relationships
 + [[R1]]
 + [[R2]]
@@ -98,6 +96,9 @@
 #### [Floor Service](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/state-machines/floor-service.pdf)
 
 #### [Transfer](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/state-machines/transfer.pdf)
+
+#### [Methods](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/methods)
+
 
 ---
 
