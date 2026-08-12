@@ -45,6 +45,11 @@ But we also need to define one or more scenarios we want to run against this ini
 
 We do this with a .yaml file.
 
+    % popdata -s mmdb_elevator.ral -c EVMAN_one_bank1.sip -t EVMAN_types.yaml
+
+In this form of the command, only a single domain database is generated, `EVMAN.ral` in this case.
+
+
 
 
 
