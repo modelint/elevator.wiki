@@ -6,4 +6,4 @@ Here are some links to documents relevant to Executable UML and the Elevator 3 C
 
 ## Sites
 
-##### [MINT] [Model Integration site managed by Leon Starr, various articles and videos](https://modelint.com/mbse)
+##### [MINT] [Model Integration site managed by Leon Starr, various articles and videos](https://modelint.com)
