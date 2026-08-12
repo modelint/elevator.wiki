@@ -79,6 +79,8 @@
 
 ### [Class Collaboration Diagram](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/collaboration-diagram/class-collaboration-diagram.pdf)
 
+### [All state text, table, pdfs](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/state-machines)
+
 #### Assigner State Machines
 
 #### [R53/Shaft](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/state-machines/R53.pdf)
