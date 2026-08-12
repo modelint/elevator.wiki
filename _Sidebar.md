@@ -99,9 +99,9 @@
 
 ### Methods
 
-#### [Bank Level](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/methods/Bank-Level)
+#### [Bank Level](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/methods/bank%20level)
 
-#### [Cabin](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/methods/Cabin)
+#### [Cabin](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/methods/cabin)
 
 
 ---
