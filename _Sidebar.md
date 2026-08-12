@@ -41,7 +41,7 @@
 
 #### [Elevator Class Diagram](https://github.com/modelint/elevator/blob/main/elevator-system/elevator-management-domain/elevator-subsystem/class-model/elevator.pdf)
 
-#### [Class Model Text File](https://github.com/modelint/elevator/blob/main/elevator-system/elevator-management-domain/elevator-subsystem/class-model/elevator.xcm)
+#### [Class Model Text File](https://github.com/modelint/elevator/blob/main/elevator-system/elevator-management-domain/elevator-subsystem/class-model/elevator.xcm) 📄 
 
 #### Classes
 + [[Accessible Shaft Level]]
