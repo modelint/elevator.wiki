@@ -81,11 +81,13 @@
 
 ### [All state text, table, pdfs](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/state-machines)
 
+### Generated state diagrams
+
 #### Assigner State Machines
 
 #### [R53/Shaft](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/state-machines/R53.pdf)
 
-#### Lifecycle State Machines
+#### Lifecycle State Models
 
 #### [Door](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/state-machines/door.pdf)
 
