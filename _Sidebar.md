@@ -85,7 +85,7 @@
 
 #### Lifecycle State Machines
 
-#### [Door](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/state-machines/door.pdf)
+#### [Door](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/state-machines/door.pdf)
 
 #### [Accessible Shaft Level](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/state-machines/asl.pdf)
 
