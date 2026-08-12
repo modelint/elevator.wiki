@@ -18,5 +18,5 @@ Flatland only parses what it needs to draw the diagrams, so it does not parse th
 
 Here's where we do some serious validation of the models. By loading the class and state models, and then parsing and loading the action language into the Shlaer-Mellor metamodel, we verify that each domain is internally consistent. And for our example, that will just be a single domain.
 
-All this is accomplished with the [popsystem]() module.
+All this is accomplished with the [popsystem](https://github.com/modelint/xuml-populate) module.
 
