@@ -1,4 +1,4 @@
-Here are some links to documents relevant to Executable UML and the Elevator 3 Case Study.
+Here are some links to documents relevant to Executable UML and the Elevator Case Study.
 
 ## Books
 
