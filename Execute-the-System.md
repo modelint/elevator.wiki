@@ -24,7 +24,9 @@ Here's where we do some serious validation of the models. By loading the class a
 
 All this is accomplished with the [popsystem](https://github.com/modelint/xuml-populate) module.
 
-This module takes all of your xcm and xsm files and attempts to populate them into an empty system repository (a database itself built from the xcm files that define the Shlaer-Mellor metamodel).
+    % popsystem -s elevator
+
+This module takes all of your xcm and xsm files and attempts to populate them into an empty system repository (a database itself built from the xcm files that define the Shlaer-Mellor metamodel). The output is a single file named: `mmdb_elevator.ral`.
 
 In the process you will need to fix any model inconsistency errors detected.
 
