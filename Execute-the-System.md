@@ -14,6 +14,8 @@ There are several lifecycle and one assigner state model in .xsm (executable sta
 
 Flatland only parses what it needs to draw the diagrams, so it does not parse the action language. But if you've gotten this far, you know that your class and state models parse okay. This provides a limited layer of validation since the parser is only checking for correct grammar within the scope of a single model file. It does not validate the integrity of the interconnected model components.
 
+So at this point you have an xcm file and several xsm files, all parsed with diagrams generated.
+
 ### 2 Populate the metamodel
 
 Here's where we do some serious validation of the models. By loading the class and state models, and then parsing and loading the action language into the Shlaer-Mellor metamodel, we verify that each domain is internally consistent. And for our example, that will just be a single domain.
@@ -26,7 +28,19 @@ In the process you will need to fix any model inconsistency errors detected.
 
 Once you've succeeded, you know that you have an internally consistent, executable model ready to run.
 
-### 3 Define an initial population
+And now you have a populated system repository holding all of your models in a form where they can be executed.
+
+### 3 Load real world data
+
+Now we need to load some application specific data into those models. For example,
+we might define two Shafts - S1 and S2, mark them as inservice, set each associated Cabin at some initial floor with
+doors open or closed, and so forth.  We specify all this in yet another human readable text file.
+The .sip file (scenario initial population) provides the information.
+
+But we also need to define one or more scenarios we want to run against this initial population.
+
+We do this with a .yaml file.
+
 
 
 
