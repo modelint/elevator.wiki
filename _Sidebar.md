@@ -75,11 +75,11 @@
 
 ---
 
-### Behavior
+### State Models
 
 ### [Class Collaboration Diagram](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/collaboration-diagram/class-collaboration-diagram.pdf)
 
-### [All state text, table, pdfs](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/state-machines)
+### [State Model Files](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/state-machines)
 
 ### Generated state diagrams
 
