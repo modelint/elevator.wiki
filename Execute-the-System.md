@@ -47,7 +47,9 @@ We do this with a .yaml file.
 
     % popdata -s mmdb_elevator.ral -c EVMAN_one_bank1.sip -t EVMAN_types.yaml
 
-In this form of the command, only a single domain database is generated, `EVMAN.ral` in this case.
+In this form of the command, only a single domain database is generated, `EVMAN.ral` in this case. That types yaml file on the end maps a model level type like `Distance` to an implementation type like `float`. That last part is a standin hack that will be replaced by a more powerful type mapping system, but it gets the job done for now.
+
+###
 
 
 
