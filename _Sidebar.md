@@ -29,8 +29,6 @@
 
 ## Elevator Management
 
-#### [[Document Register]]
-
 ### Technical Notes
 
 #### [Floor select algorithm](https://github.com/modelint/elevator/blob/main/elevator-system/elevator-management-domain/elevator-subsystem/docs/technical-notes/Floor%20select%20algorithm%20tn_1%20v3_0.pdf)
