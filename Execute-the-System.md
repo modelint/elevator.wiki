@@ -16,7 +16,7 @@ There are several lifecycle and one assigner state model in .xsm (executable sta
 
 Flatland only parses what it needs to draw the diagrams, so it does not parse the action language. But if you've gotten this far, you know that your class and state models parse okay. This provides a limited layer of validation since the parser is only checking for correct grammar within the scope of a single model file. It does not validate the integrity of the interconnected model components.
 
-So at this point you have an xcm file and several xsm files, all parsed with svg or pdf diagrams generated.
+So at this point you have an xcm file and several xsm files, all parsed with svg or pdf diagrams generated and nice .md markdown state tables that illustrate and explain what happens when unexpected events arrive in the wrong state.
 
 ### 2 Populate the metamodel
 
