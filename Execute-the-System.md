@@ -11,3 +11,11 @@ EVMAN is modeled as a single subsystem so we have only one class model in a file
 Using the [Flatland]() module, we simultaneously parse the .xcm (executable class model) text and generate a class diagram in the desired notation and layout you specify in your elevator.mls (model layout sheet) text file.
 
 There are several lifecycle and one assigner state model in .xsm (executable state model) files. You also use flatland to process each of those files.
+
+Flatland only parses what it needs to draw the diagrams, so it does not parse the action language. But if you've gotten this far, you know that your class and state models parse okay. This provides a limited layer of validation since the parser is only checking for correct grammar within the scope of a single model file. It does not validate the integrity of the interconnected model components.
+
+### 2 Populate the metamodel
+
+Here's where we do some serious validation of the models. By loading the class and state models, and then parsing and loading the action language into the Shlaer-Mellor metamodel, we verify that each domain is internally consistent. And for our example, that will just be a single domain.
+
+
