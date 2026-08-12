@@ -97,7 +97,11 @@
 
 #### [Transfer](https://github.com/modelint/elevator/blob/main/elevator/elevator-management/elevator/state-machines/transfer.pdf)
 
-#### [Methods](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/methods)
+### Methods
+
+#### [Bank Level](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/methods/Bank-Level)
+
+#### [Cabin](https://github.com/modelint/elevator/tree/main/elevator-system/elevator-management-domain/elevator-subsystem/methods/Cabin)
 
 
 ---
