@@ -1,4 +1,4 @@
-The Elevator Case Study consists of a single modeled application level domain and a handful of currently un-modeled service domains.
+The Elevator Case Study consists of a single modeled application level domain, Elevator Management (EVMAN), and a handful of currently un-modeled service domains.
 
 Fortunately, the model debugger we will be using has the ability to stub out the missing domains so that we can execute a single domain and evaluate it in a simulated context.
 
