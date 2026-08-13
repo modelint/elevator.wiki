@@ -1,9 +1,7 @@
 ### [[The requirements]]
 ---
 
-### System and Domains
-
-#### [[The big picture]]
+### [[System and Domains]]
 
 #### [Domain diagram](https://github.com/modelint/elevator/blob/main/elevator-system/domains/Domain%20Chart.pdf)
 
