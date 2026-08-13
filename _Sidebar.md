@@ -25,7 +25,7 @@
 
 ### [[Elevator Subsystem]]
 
-### [[Class Model]]
+### [[Elevator Class Model]]
 
 ### Technical Notes
 
