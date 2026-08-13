@@ -1,5 +1,9 @@
-Here's an overview of how we can build, validate, and execute the Elevator Case Study system using the open source [Blueprint MBSE toolchain]().
+The Elevator Case Study consists of a single modeled application level domain and a handful of currently un-modeled service domains.
 
-The full documentation is linked above, but here we will do a simple walkthrough.
+Fortunately, the model debugger we will be using has the ability to stub out the missing domains so that we can execute a single domain and evaluate it in a simulated context.
 
-To simplify things, we are going to assume that the only domain modeled so far is the most important one, the Elevator Management domain (EVMAN). We'll rely on our model debugger to stub out interfaced to its service domains.
+Here we walk through the steps necessary to parse, validate, specify scenarios, and interactively run the models.
+
+We'll use the open source [Blueprint MBSE toolchain](https://github.com/modelint/blueprint).
+
+See the wiki sidebar for each step.
