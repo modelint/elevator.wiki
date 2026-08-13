@@ -40,11 +40,11 @@
 
 #### [[1 Parse the models]]
 
-#### [[2 Validate the mdoels]]
+#### [[2 Validate the models]]
 
 #### [[3 Define scenarios]]
 
-#### [[4 Execute the mdoels]]
+#### [[4 Execute the models]]
 
 ---
 
