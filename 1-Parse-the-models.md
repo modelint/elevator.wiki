@@ -14,5 +14,7 @@ Using the [state model parser](https://github.com/modelint/xsm-parser) standalon
 
     % xsm cabin.xsm -t
 
-So having generated your class and state model diagrams, you know that the models (minus the actions) are expressed in the correct grammar.  But you don't yet know if the aggregate model is internally consistent.  A statement in the action language might reference an undefined attribute or relationship, for example. 
+So having generated your class and state model diagrams, you know that the models (minus the actions) are expressed in the correct grammar.  But you don't yet know if the aggregate model is internally consistent.  A statement in the action language might reference an undefined attribute or relationship, for example.
+
+We take care of that in the next step.
 
