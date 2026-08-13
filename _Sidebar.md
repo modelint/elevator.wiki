@@ -18,7 +18,7 @@
 
 ---
 
-## Elevator Management Models
+### Elevator Management Models
 
 ### [[Modeling a domain]]
 
