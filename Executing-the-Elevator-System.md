@@ -4,6 +4,4 @@ The Elevator Case Study consists of a single modeled application level domain, E
 
 Fortunately, the model debugger lets us stub out the missing domains so that we can execute a single domain and evaluate it in a simulated context.
 
-We'll use the open source [Blueprint MBSE toolchain](https://github.com/modelint/blueprint).
-
-See the wiki sidebar for each step.
+We'll use a succession of modules in the open source [Blueprint MBSE toolchain](https://github.com/modelint/blueprint) as listed in the wiki sidebar.
