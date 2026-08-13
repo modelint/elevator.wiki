@@ -1,5 +1,3 @@
-### 1 Parse the model files and generate the diagrams
-
 EVMAN is modeled as a single subsystem so we have only one class model in a file named `elevator.xcm`.
 
 Using the [Flatland]() module, we simultaneously parse the .xcm (executable class model) text and generate a class diagram in the desired notation and layout you specify in your elevator.mls (model layout sheet) text file.
