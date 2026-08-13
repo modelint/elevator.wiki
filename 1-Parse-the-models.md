@@ -12,5 +12,7 @@ Flatland only parses what it needs to draw the state model diagrams. The action 
 
 Using the [state model parser](https://github.com/modelint/xsm-parser) standalone, you can also generate some nice markdown state tables that illustrate and explain what happens when unexpected events arrive in the wrong state.)
 
+    % xsm cabin.xsm -t
+
 So having generated your class and state model diagrams, you know that the models (minus the actions) are expressed in the correct grammar.  But you don't yet know if the aggregate model is internally consistent.  A statement in the action language might reference an undefined attribute or relationship, for example. 
 
