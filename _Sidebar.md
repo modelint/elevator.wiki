@@ -27,7 +27,7 @@
 
 ### [[Elevator Class Model]]
 
-### [[State Models]]
+### [[State Models and Actions]]
 
 ### Technical Notes
 
