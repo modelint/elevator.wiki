@@ -1,8 +1,5 @@
+Here's an overview of how we can build, validate, and execute the Elevator Case Study system using the open source [Blueprint MBSE toolchain]().
 
-### [[Execute the System]]
+The full documentation is linked above, but here we will do a simple walkthrough.
 
-### 1 Load and validate the system
-### 2 Define an initial population
-### 3 Define a scenario
-### 4 Initialize MX via model debugger
-### 5 Interactively run scenario
+To simplify things, we are going to assume that the only domain modeled so far is the most important one, the Elevator Management domain (EVMAN). We'll rely on our model debugger to stub out interfaced to its service domains.
