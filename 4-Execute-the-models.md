@@ -9,7 +9,13 @@ A scenario is defined in a `.yaml` file. There you specify a set of actors and a
 
 -s (system) specifies the system folder, -p (playground) specifies the location of both the .sip and any compatible scenarios, -x (execute) is the selected scenario, -o (output) is the name of the sequence diagram to be output, and -sd selects the theme/style to use when drawing the diagram.
 
+A _playground_ is just the name of a folder that packages a `.sip` file and its compatible scenarios.
 
-Now that we have our elevator management domain repository populated with real world elevator data alongside our models in a separate database we can execute our system interactively using the model debugger (mdb) module which drives the model execution (mx) module.
+Alternatively, you could have just typed:
 
+    % mdb
+
+And specified all of these components interactively at the mdb prompts.
+
+You can see the result of your session as a text log and an optional sequence diagram. The sequence diagram can be drawn all at once at the end of the session or interactively so that you can better visualize what's happening at any point in your scenario.
 
