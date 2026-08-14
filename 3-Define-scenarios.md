@@ -1,10 +1,12 @@
-Next we load some real world data into those models. For example,
+Now that the models have been validated, we can load some real world data into them. 
+
+For example,
 we might define a single [[Bank]] with two [[Shaft]]s - S1 and S2, mark them as in service, set each associated [[Cabin]] at some initial [[Floor]] with
 [[Door]]s open or closed, and so forth.  We specify all this in a `.sip` (scenario initial population) file.
 
-But we also need to define one or more scenarios we want to run against this initial population.
+We can then define one or more scenarios we want to run against this initial population.
 
-We do this with a .yaml file.
+A scenario is defined in a .yaml file.
 
     % popdata -s mmdb_elevator.ral -c EVMAN_one_bank1.sip -t EVMAN_types.yaml
 
