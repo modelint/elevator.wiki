@@ -1,4 +1,4 @@
-Now that we have an executable domain populated with some real world data, we're ready to fire up the model debugger and watch the domain in action.
+Now that we have an executable domain populated with some real world data, we're ready to fire up the [model debugger](https://github.com/modelint/model-debugger) and watch the domain in action.
 
 We can interact with that domain in one of two modes. We could just fire it up, inject an event and see what happens. But it's usually more useful to define a scenario and then run it. We can configure the scenario so that it pauses for interaction so that we can inspect the domain part way through.
 
