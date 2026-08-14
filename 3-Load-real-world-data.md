@@ -10,6 +10,6 @@ Here's the command:
 
     % popdata -s mmdb_elevator.ral -c EVMAN_one_bank1.sip -t EVMAN_types.yaml
 
-This commadn single domain database is generated, `EVMAN.ral` in this case. That types yaml file on the end maps a model level type like `Distance` to an implementation type like `float`. That last part is a standin hack that will be replaced by a more powerful type mapping system, but it gets the job done for now.
+The database is output as `<domain_alias>.ral`, `EVMAN.ral` in this case. That types `.yaml` file tacked on the end maps a model level type like `Distance` to an implementation type like `float`. That last part is somewhat of a cheat that will be replaced by a more powerful type mapping system, but it gets the job done for now.
 
 A _playground_ is a folder containing a single sip file and multiple compatible scenarios.
