@@ -42,7 +42,7 @@
 
 #### [[2 Validate the complete domain]]
 
-#### [[3 3 Load real world data]]
+#### [[3 Load real world data]]
 
 #### [[4 Execute the models]]
 
