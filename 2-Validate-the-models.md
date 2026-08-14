@@ -2,10 +2,12 @@ Here's where we do some serious validation of the models. By loading the class a
 
     % popsystem -s elevator
 
-The [popsystem](https://github.com/modelint/xuml-populate) module takes all of your `.xcm` and `.xsm` files and attempts to populate them into an empty system repository (a database itself built from the xcm files that define the [Shlaer-Mellor metamodel](https://github.com/modelint/shlaer-mellor-metamodel). The output is a single file named: `mmdb_elevator.ral`.
+The [popsystem](https://github.com/modelint/xuml-populate) module takes all of your `.xcm` and `.xsm` files and attempts to populate them into an empty system repository (a database itself built from the xcm files that define the [Shlaer-Mellor metamodel](https://github.com/modelint/shlaer-mellor-metamodel).
 
-In the process you will need to fix any model inconsistency errors detected.
+We say 'attempts' since any inconsistencies in the models will fail with one or more errors that need to be fixed.
 
-Once you've succeeded, you know that you have an internally consistent, executable model ready to run.
+Once you've succeeded, you know that you have an internally consistent, executable domain ready to run.
 
-And now you have a populated system repository holding all of your models in a form where they can be executed.
+The output is a single file named: `mmdb_<domain>.ral`.
+
+In our case we only have one domain to validate giving us `mmdb_elevator.ral`.
