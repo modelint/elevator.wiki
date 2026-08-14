@@ -4,7 +4,7 @@ For example,
 we might define a single [[Bank]] with two [[Shaft]]s - S1 and S2, mark them as in service, set each associated [[Cabin]] at some initial [[Floor]] with
 [[Door]]s open or closed, and so forth.  We specify all this in a `.sip` (scenario initial population) file.
 
-But where do we put this data? Using the `mmdb_elevator.ral` database we use the [popdata](https://github.com/modelint/domain-populate) module to generate yet another a database for our domain. In our case it will have a table for each modeled class, Shaft, Cabin, Door, etc. Then the initial population data from the sip file populates the rows of those tables.
+But where do we put this data? Using the `mmdb_elevator.ral` database we use the [popdata](https://github.com/modelint/domain-populate) module to generate yet another a database for our domain. In our case it will have a table for each modeled class, Shaft, Cabin, Door, etc. Then the initial population data from the `.sip` file populates the rows of those tables.
 
 Here's the command:
 
