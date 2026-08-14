@@ -4,7 +4,7 @@ For example,
 we might define a single [[Bank]] with two [[Shaft]]s - S1 and S2, mark them as in service, set each associated [[Cabin]] at some initial [[Floor]] with
 [[Door]]s open or closed, and so forth.  We specify all this in a `.sip` (scenario initial population) file.
 
-We can then feed that sip file into the [popdata]() command, along with the validated domain to generate a domain populated with the real world data.
+We can then feed that sip file into the [popdata](https://github.com/modelint/domain-populate) command, along with the validated domain to generate a domain populated with the real world data.
 
     % popdata -s mmdb_elevator.ral -c EVMAN_one_bank1.sip -t EVMAN_types.yaml
 
