@@ -2,7 +2,7 @@ Here's where we do some serious validation of the models. By loading the class a
 
     % popsystem -s elevator
 
-The [popsystem](https://github.com/modelint/xuml-populate) module takes all of your `.xcm` and `.xsm` files and attempts to populate them into an empty system repository (a database itself built from the xcm files that define the [Shlaer-Mellor metamodel](https://github.com/modelint/shlaer-mellor-metamodel).
+The [popsystem](https://github.com/modelint/xuml-populate) module takes all of your `.xcm` and `.xsm` files and attempts to populate them into an empty system repository (a database itself built from the `xcm` files that define the [Shlaer-Mellor metamodel](https://github.com/modelint/shlaer-mellor-metamodel).
 
 We say 'attempts' since any inconsistencies in the models will fail with one or more errors that need to be fixed.
 
