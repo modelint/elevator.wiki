@@ -1,3 +1,9 @@
+Now that we have an executable domain populated with some real world data, we're ready to fire up the model debugger and watch the domain in action.
+
+We can interact with that domain in one of two modes. We could just fire it up, inject an event and see what happens. But it's usually more useful to define a scenario and then run it. We can configure the scenario so that it pauses for interaction so that we can inspect the domain part way through.
+
+
+
 Now that we have our elevator management domain repository populated with real world elevator data alongside our models in a separate database we can execute our system interactively using the model debugger (mdb) module which drives the model execution (mx) module.
 
     % mdb -s elevator -p one_bank_one_shaft -x EVMAN_L_to_3_up -o L3up_sequence.svg -sd elevator
