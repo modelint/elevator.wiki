@@ -40,7 +40,7 @@
 
 #### [[1 Parse individual models]]
 
-#### [[2 2 Validate the complete domain]]
+#### [[2 Validate the complete domain]]
 
 #### [[3 Define scenarios]]
 
