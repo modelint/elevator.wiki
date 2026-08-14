@@ -38,9 +38,9 @@
 
 ### [[Executing the Elevator System]]
 
-#### [[1 Parse the models]]
+#### [[1 Parse individual models]]
 
-#### [[2 Validate the models]]
+#### [[2 2 Validate the complete domain]]
 
 #### [[3 Define scenarios]]
 
