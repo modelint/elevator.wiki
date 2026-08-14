@@ -1,5 +1,3 @@
-### 3 Load real world data
-
 Now we need to load some application specific data into those models. For example,
 we might define two Shafts - S1 and S2, mark them as inservice, set each associated Cabin at some initial floor with
 doors open or closed, and so forth.  We specify all this in yet another human readable text file.
