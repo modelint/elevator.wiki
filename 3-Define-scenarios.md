@@ -1,7 +1,6 @@
-Now we need to load some application specific data into those models. For example,
-we might define two Shafts - S1 and S2, mark them as inservice, set each associated Cabin at some initial floor with
-doors open or closed, and so forth.  We specify all this in yet another human readable text file.
-The .sip file (scenario initial population) provides the information.
+Now we need to load some real world data into those models. For example,
+we might define two [[Shaft]]s - S1 and S2, mark them as inservice, set each associated [[Cabin]] at some initial [[Floor]] with
+[[Door]]s open or closed, and so forth.  We specify all this in a `.sip` (scenario initial population) file.
 
 But we also need to define one or more scenarios we want to run against this initial population.
 
