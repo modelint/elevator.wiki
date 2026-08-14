@@ -11,3 +11,5 @@ Once you've succeeded, you know that you have an internally consistent, executab
 The output is a single file named: `mmdb_<domain>.ral`.
 
 In our case we only have one domain to validate giving us `mmdb_elevator.ral`.
+
+This is a database where the schema is the modeling language as a metamodel (mmdb) where each table is a language element (class, state, action, etc) and the rows are the modeled elevator classes, states, actions, etc.
